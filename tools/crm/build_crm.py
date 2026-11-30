@@ -11,9 +11,9 @@ body = open(P('tools/crm/body.html'), encoding='utf-8').read()
 css = open(P('tools/crm/crm.css'), encoding='utf-8').read()
 
 URL = 'https://neosongsanhae.github.io/mesionlanding-embed/crm.html'
-title = '메시온 CRM 대행 | 리뷰로 설계한 카카오 CRM, 솔루션비 없이 발송까지'
-og_title = '우리 브랜드 리뷰로 설계한 CRM, 솔루션비 없이 발송까지'
-desc = '리뷰 분석부터 캠페인 설계, 소재 제작, 발송, 성과 보고까지 메시온이 맡습니다. 솔루션 이용료와 대행비 없이 발송비만 내시면 됩니다.'
+title = '메시온 CRM 풀케어 | 솔루션비·대행비 0원 카카오 CRM 대행'
+og_title = '솔루션비·대행비 0원, 리뷰 데이터로 설계하는 카카오 CRM'
+desc = '자사·경쟁사 후기 분석부터 타겟 분기, 카피·소재 제작, 발송까지 메시온이 전담합니다. 솔루션비와 대행비 없이 보낸 만큼의 발송비만 내시면 됩니다.'
 SRC = 'CRM 대행 페이지'
 
 def cut(s, start, end_tok, from_idx=0):
@@ -32,7 +32,7 @@ head += '<style>\n' + css + '</style>\n'
 
 topbar = cut(intro, '<div class="topbar">', '</div></div>').replace('href="intro.html"', 'href="crm.html"')
 pbar = '<div class="pbar"><i id="pfill"></i></div>'
-cstrip_i = intro.index('<div class="cstrip"'); cstrip = intro[cstrip_i:intro.index('\n', cstrip_i)]
+cstrip_i = intro.index('<div class="cstrip"'); cstrip = intro[cstrip_i:intro.index('\n', cstrip_i)].replace('<span class="fk2">주요 고객사</span>', '<span class="fk2">패션·뷰티·헬스케어까지 116개 브랜드가 메시온으로 보냈습니다</span>')
 fb_i = intro.index('<div class="ldform" data-pre="b">')
 fb_j = intro.index('<div class="lddone">', fb_i); fb_j = intro.index('</div>\n      </div>', fb_j) + len('</div>\n      </div>')
 form_b = intro[fb_i:fb_j]
