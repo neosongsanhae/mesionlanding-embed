@@ -2259,8 +2259,8 @@ body{background:#fff}
 /* 첫 화면 */
 .crhero{background:#fff!important;border-bottom:1px solid var(--c-ln)}
 #deck>.slide.crhero{padding-top:clamp(100px,9vw,136px)!important;padding-bottom:clamp(64px,7vw,96px)!important}
-.crhg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(40px,5vw,72px);align-items:center}
-.crhc h1{margin:0;font-size:clamp(34px,3.9vw,52px);line-height:1.22;letter-spacing:-.045em;font-weight:800;color:var(--c-ink)}
+.crhg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,5vw,72px);align-items:center}
+.crhc h1{margin:0;font-size:clamp(32px,3.5vw,48px);line-height:1.24;letter-spacing:-.045em;font-weight:800;color:var(--c-ink)}
 .crhc h1 .em{color:var(--c-b)}
 .crlead{margin:22px 0 0;font-size:20px;color:var(--c-ink2)}
 .crhact{margin-top:32px}
@@ -2363,6 +2363,167 @@ body{background:#fff}
   .crunit{justify-content:flex-start;gap:8px 18px}
   .crstamp{right:-6px;top:-22px;width:68px;height:68px;font-size:12.5px}
 }
+
+/* 첫 화면 오른쪽: 고객사 성과 */
+.crres{display:flex;flex-direction:column;gap:12px}
+.crresh{font-size:13.5px;font-weight:700;color:var(--c-mut)}
+.crr2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.crrb{display:flex;flex-direction:column;gap:4px;border:1px solid var(--c-ln);border-radius:12px;padding:18px 20px;background:#fff}
+.crrb .rw{font-size:13px;color:var(--c-mut)}
+.crrb b{font-size:34px;letter-spacing:-.04em;color:var(--c-ink);font-variant-numeric:tabular-nums;line-height:1.15}
+.crrb b small{font-size:.5em;margin-left:2px}
+.crrb .rl{font-size:13.5px;font-weight:600;color:var(--c-ink2)}
+.crrb.crhi{background:var(--c-b);border-color:var(--c-b);padding:24px 24px}
+.crrb.crhi .rw{color:#cfe0ff}.crrb.crhi b{color:#fff;font-size:clamp(44px,4.4vw,60px)}.crrb.crhi .rl{color:#fff}
+
+/* 리뷰 근거 줄 */
+.crev{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));max-width:980px;margin:36px auto 0;border:1px solid var(--c-ln);border-radius:12px;overflow:hidden;background:#fff}
+.crevh{display:flex;align-items:center;padding:0 22px;font-size:13.5px;font-weight:800;color:var(--c-bd);background:var(--c-bt)}
+.crevc{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border-left:1px solid var(--c-ln)}
+.crevc .et{font-size:13px;color:var(--c-mut)}
+.crevc b{font-size:24px;letter-spacing:-.03em;color:var(--c-ink);font-variant-numeric:tabular-nums}
+.crevc .ces{font-size:13px;color:var(--c-ink2)}
+.crduo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;margin-top:4px}
+.crduo i{display:block;height:8px;border-radius:2px;background:var(--c-ln2);width:var(--w)}
+.crduo i.xme{background:var(--c-b);min-width:5px}
+.crduo em{font-style:normal;font-size:13px;font-weight:700;color:var(--c-ink);font-variant-numeric:tabular-nums}
+.crcap{margin:10px 0 0;text-align:center;font-size:12.5px;color:var(--c-mut)}
+
+/* 발송 데이터 차트 */
+.crsplit{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,5vw,72px);align-items:center}
+.crcall{margin-top:28px;padding:20px;border:1px solid var(--c-ln);border-radius:12px;background:#fff}
+.crcall>b{font-size:15px;color:var(--c-ink)}
+.crdrop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0 12px;border:1px solid var(--c-ln);border-radius:8px;overflow:hidden}
+.crdrop span{display:flex;flex-direction:column;gap:2px;padding:12px 14px;font-size:12.5px;color:var(--c-mut);border-left:1px solid var(--c-ln)}
+.crdrop span:first-child{border-left:0}
+.crdrop em{font-style:normal;font-size:22px;font-weight:800;color:var(--c-ink);font-variant-numeric:tabular-nums}
+.crdrop span:nth-child(2) em{color:#b45309}.crdrop span:nth-child(3) em{color:#dc2626}
+.crcall p{margin:0;font-size:14.5px;color:var(--c-ink2)}
+.crchart{border:1px solid var(--c-ln);border-radius:12px;background:#fff;padding:22px 24px 16px}
+.crchh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.crchh b{font-size:15.5px;color:var(--c-ink)}
+.crchh span{font-size:12.5px;color:var(--c-mut)}
+.crax,.crrw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) 44px;gap:14px;align-items:center}
+.crax{font-size:12px;color:var(--c-mut);font-variant-numeric:tabular-nums;padding-bottom:6px;border-bottom:1px solid var(--c-ln)}
+.crax .axl{display:flex;justify-content:space-between}
+.crax .axl i{font-style:normal}
+.crrw{padding:10px 0;border-bottom:1px solid var(--c-g1)}
+.crrw:last-child{border-bottom:0}
+.crrw .xlb{font-size:14.5px;color:var(--c-ink)}
+.crrw .xtr{position:relative;height:14px;background:linear-gradient(var(--c-ln2),var(--c-ln2)) center/1px 100% no-repeat}
+.crrw .xtr i{position:absolute;top:2px;height:10px;width:calc(var(--v) / .3 * 50%);border-radius:2px}
+.crrw.xup .xtr i{left:50%;background:var(--c-b)}
+.crrw.xdn .xtr i{right:50%;background:#f87171}
+.crrw b{font-size:15px;text-align:right;font-variant-numeric:tabular-nums}
+.crrw.xup b{color:var(--c-bd)}.crrw.xdn b{color:#dc2626}
+
+/* 쿠폰팩·매체 */
+.crduo2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:980px;margin:28px auto 0}
+.crbx{border:1px solid var(--c-ln);border-radius:12px;background:#fff;padding:22px;display:flex;flex-direction:column}
+.crbxh{font-size:16px;font-weight:800;color:var(--c-ink);margin-bottom:8px}
+.crbxp{margin:0 0 14px;font-size:14.5px;line-height:1.6;color:var(--c-ink2)}
+.crtl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--c-ln);border-radius:8px;overflow:hidden;margin-top:auto}
+.crtc{display:flex;flex-direction:column;gap:2px;padding:11px 12px;border-left:1px solid var(--c-ln)}
+.crtc:first-child{border-left:0}
+.crtc b{font-size:14.5px;color:var(--c-ink)}
+.crtc span{font-size:12.5px;color:var(--c-mut)}
+.crtc.dl{background:var(--c-bt)}.crtc.dl b{color:var(--c-bd)}
+.xmd{display:inline-block;font-style:normal;font-size:12px;font-weight:700;border-radius:4px;padding:3px 7px;white-space:nowrap}
+.xmd.xbm{background:#fef9c3;color:#713f12}.xmd.xtt{background:#dcfce7;color:#166534}.xmd.xat{background:var(--c-bt);color:var(--c-bd)}
+.crmed{display:flex;flex-direction:column;margin-top:6px}
+.crmed div{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--c-ln)}
+.crmed div:first-child{border-top:0}
+.crmed span{font-size:14.5px;color:var(--c-ink2)}
+.crmed b{font-size:16px;color:var(--c-ink);font-variant-numeric:tabular-nums}
+.crfat{margin-top:auto;padding-top:12px;border-top:1px solid var(--c-ln);display:flex;justify-content:space-between;align-items:baseline}
+.crfat>span{font-size:13.5px;font-weight:700;color:var(--c-ink2)}
+.crfat>b{font-size:20px;color:var(--c-ink);font-variant-numeric:tabular-nums}
+.crfat>b i{font-style:normal;color:var(--c-mut);margin:0 4px}
+
+/* 받아 보시는 것 */
+.crget{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+.crget>span{font-size:14px;font-weight:700;color:var(--c-mut)}
+.crget ul{list-style:none;margin:0;padding:0;display:flex;gap:8px;flex-wrap:wrap}
+.crget li{font-size:14.5px;font-weight:700;color:var(--c-ink);background:#fff;border:1px solid var(--c-ln);border-radius:6px;padding:9px 14px;white-space:nowrap}
+
+@media (max-width:980px){
+  .crsplit,.crduo2{grid-template-columns:minmax(0,1fr)}
+  .crev{grid-template-columns:minmax(0,1fr)}
+  .crevh{padding:12px 20px}
+  .crevc{border-left:0;border-top:1px solid var(--c-ln)}
+}
+@media (max-width:560px){
+  .crr2{grid-template-columns:minmax(0,1fr)}
+  .crax,.crrw{grid-template-columns:minmax(0,1fr) minmax(0,.9fr) 40px;gap:10px}
+  .crrw .xlb{font-size:13.5px}
+  .crtl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .crtc:nth-child(3){border-left:0}
+  .crtc:nth-child(n+3){border-top:1px solid var(--c-ln)}
+  .crmed div{grid-template-columns:minmax(0,1fr) auto}
+  .crmed span{grid-column:1/-1;grid-row:2}
+}
+
+/* 첫 화면 오른쪽: 한 브랜드를 맡았을 때 */
+.crdos{border:1px solid var(--c-ln);border-radius:12px;background:#fff;overflow:hidden}
+.crdosh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid var(--c-ln);background:var(--c-g0)}
+.crdosh b{font-size:15px;color:var(--c-ink)}
+.crdg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.crdg div{display:flex;flex-direction:column;gap:4px;padding:22px 20px;border-top:1px solid var(--c-ln)}
+.crdg div:nth-child(-n+2){border-top:0}
+.crdg div:nth-child(2n){border-left:1px solid var(--c-ln)}
+.crdg b{font-size:clamp(28px,2.8vw,38px);letter-spacing:-.04em;color:var(--c-b);font-variant-numeric:tabular-nums;line-height:1.1}
+.crdg span{font-size:14.5px;color:var(--c-ink2)}
+.crdosf{padding:14px 20px;border-top:1px solid var(--c-ln);font-size:14px;font-weight:700;color:var(--c-ink2);background:var(--c-bt)}
+
+/* 후기 → 카피 */
+.crlex{display:grid;grid-template-columns:minmax(0,1.2fr) 80px minmax(0,.8fr);align-items:center;max-width:1060px;margin:52px auto 0}
+.crlexl{display:flex;flex-direction:column;gap:10px}
+.crlr{display:grid;grid-template-columns:minmax(0,1.1fr) auto minmax(0,1fr);gap:14px;align-items:center;background:#fff;border:1px solid var(--c-ln);border-radius:12px;padding:14px 18px}
+.crlw{font-size:16px;font-weight:600;color:var(--c-ink)}
+.crlw em{display:block;font-style:normal;font-size:13px;font-weight:700;color:var(--c-bd);margin-top:2px;font-variant-numeric:tabular-nums}
+.crlto{font-size:12px;font-weight:700;color:var(--c-mut);background:var(--c-g1);border-radius:4px;padding:4px 8px;white-space:nowrap}
+.crlr>b{font-size:16.5px;color:var(--c-ink)}
+.crfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1060px;margin:28px auto 0}
+.crfacts div{display:flex;flex-direction:column;gap:3px;border:1px solid var(--c-ln);border-radius:12px;padding:18px 20px;background:#fff}
+.crfacts .et{font-size:13px;color:var(--c-mut)}
+.crfacts b{font-size:26px;letter-spacing:-.03em;color:var(--c-ink);font-variant-numeric:tabular-nums}
+.crfacts .ces{font-size:13.5px;color:var(--c-ink2)}
+.crfacts em{font-style:normal;margin-top:10px;padding-top:10px;border-top:1px solid var(--c-g1);font-size:14.5px;font-weight:700;color:var(--c-bd)}
+
+/* 인터뷰 → 지킨 것 */
+.crint{max-width:960px;margin:44px auto 0;border:1px solid var(--c-ln);border-radius:12px;overflow:hidden;background:#fff}
+.crinth,.crir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.crinth span{padding:14px 22px;font-size:13.5px;font-weight:800;color:var(--c-mut);background:var(--c-g0);border-bottom:1px solid var(--c-ln)}
+.crinth span+span{color:var(--c-bd);background:var(--c-bt);border-left:1px solid var(--c-ln)}
+.crir>*{padding:16px 22px;border-top:1px solid var(--c-g1);font-size:16px;line-height:1.5}
+.crir:nth-child(2)>*{border-top:0}
+.crask{color:var(--c-ink2)}
+.crir>b{color:var(--c-ink);border-left:1px solid var(--c-ln);position:relative;padding-left:44px}
+.crir>b::before{content:"";position:absolute;left:22px;top:22px;width:10px;height:5px;border-left:2.5px solid var(--c-b);border-bottom:2.5px solid var(--c-b);transform:rotate(-45deg)}
+
+/* 비용 제목 둘째 줄, 성과 줄 */
+.crsub{display:block;font-size:.6em;color:var(--c-b);margin-top:6px}
+.crresrow{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));max-width:980px;margin:36px auto 0;border:1px solid var(--c-ln);border-radius:12px;overflow:hidden;background:#fff}
+.crresrow .crresh{display:flex;align-items:center;padding:0 20px;font-size:13.5px;font-weight:800;color:var(--c-ink2);background:var(--c-g0)}
+.crresrow div{display:flex;flex-direction:column;gap:3px;padding:16px 20px;border-left:1px solid var(--c-ln)}
+.crresrow b{font-size:24px;letter-spacing:-.03em;color:var(--c-bd);font-variant-numeric:tabular-nums}
+.crresrow div span{font-size:13px;color:var(--c-ink2)}
+
+@media (max-width:980px){
+  .crlex{grid-template-columns:minmax(0,1fr);gap:20px}
+  .crfacts,.crresrow{grid-template-columns:minmax(0,1fr)}
+  .crresrow .crresh{padding:12px 20px}
+  .crresrow div{border-left:0;border-top:1px solid var(--c-ln)}
+}
+@media (max-width:560px){
+  .crlr{grid-template-columns:minmax(0,1fr) auto;row-gap:8px}
+  .crlr>b{grid-column:1/-1}
+  .crinth,.crir{grid-template-columns:minmax(0,1fr)}
+  .crinth span+span{display:none}
+  .crir>b{border-left:0;border-top:0;padding-top:0}
+  .crir>b::before{top:6px}
+  .crdg b{font-size:26px}
+}
 </style>
 </head>
 <body>
@@ -2374,44 +2535,93 @@ body{background:#fff}
     <div class="crhg">
       <div class="crhc">
         <span class="crey">카카오·네이버 메시지 CRM 대행</span>
-        <h1>링크만 주세요<br><span class="em">CRM은 메시온이 운영합니다</span></h1>
-        <p class="crlead">솔루션비·대행비 0원. 보낸 만큼의 발송비만 내세요.</p>
+        <h1>우리 브랜드를 이렇게까지<br><span class="em">공부하는 CRM 팀, 0원입니다</span></h1>
+        <p class="crlead">후기를 전부 읽고 브랜드 원칙대로 캠페인을 만들어 보냅니다.<br>솔루션비·대행비 없이, 담당자님은 승인만 하세요.</p>
         <div class="hact crhact"><button class="hcta" type="button" data-lead data-from="첫 화면">상담 신청하기</button></div>
-        <ul class="crtick"><li>솔루션비 0원</li><li>대행비 0원</li><li>담당자는 주 1회 승인</li></ul>
+        <ul class="crtick"><li>솔루션비 0원</li><li>대행비 0원</li><li>담당자는 승인만</li></ul>
       </div>
-      <div class="crok" aria-label="승인 화면 예시">
-        <div class="crokh"><b>이번 주 캠페인</b><span class="crex">예시</span></div>
-        <div class="crmsgc">
-          <div class="crmh"><img src="creatives/axp/a1207eb6a9.webp" alt="카카오톡" width="22" height="22"><b>브랜드메시지</b><span>일요일 11시 · 채널 친구</span></div>
-          <div class="crmimg" aria-hidden="true"><span>겨울 기획전</span><b>최대 40%</b></div>
-          <p><b>올겨울 가장 많이 찾은 아우터</b>기획전에서 한 번에 만나 보세요.</p>
-          <span class="crmbtn">기획전 보러 가기</span>
+      <div class="crdos" aria-label="한 브랜드를 맡았을 때 한 일">
+        <div class="crdosh"><b>슈즈 브랜드 하나를 맡았을 때</b><span class="crex">실제 사례</span></div>
+        <div class="crdg">
+          <div><b>5.8만 건</b><span>고객 후기를 읽었습니다</span></div>
+          <div><b>11.7만 건</b><span>자사몰 주문을 분석했습니다</span></div>
+          <div><b>3년 치</b><span>검색 시즌을 봤습니다</span></div>
+          <div><b>48장</b><span>운영 제안서를 만들었습니다</span></div>
         </div>
-        <div class="crokm">외 2건 · 발송 준비 완료</div>
-        <span class="crokb">이번 주 캠페인 승인하기</span>
+        <div class="crdosf">시작은 브랜드 인터뷰 한 번이었습니다</div>
       </div>
     </div>
   </div>
 </section>
 <div class="cstrip" aria-label="주요 고객사"><span class="fk2">주요 고객사</span><div class="cmq"><div class="ctk" style="--cd:22s"><span class="clg"><img class="clgimg" src="creatives/intro/14cf634e6dce.png" alt="핫핑"></span><span class="clg"><img class="clgimg" src="creatives/intro/5257914d04a1.svg" alt="대웅제약"></span><span class="clg"><img class="clgimg" src="creatives/intro/2abbf4f56745.png" alt="젝시믹스"></span><span class="clg"><img class="clgimg" src="creatives/intro/be3d9f599dce.png" alt="락티브"></span><span class="clg"><img class="clgimg" src="creatives/intro/198900b3390c.png" alt="시크폭스"></span><span class="clg"><img class="clgimg" src="creatives/intro/ba0077c26399.png" alt="해피콜"></span><span class="clg"><img class="clgimg" src="creatives/intro/04c959ebf190.svg" alt="감탄브라"></span><span class="clg"><img class="clgimg" src="creatives/intro/b8b5002d449d.png" alt="이지듀"></span><span class="clg"><img class="clgimg" src="creatives/intro/9573efd22fbf.svg" alt="바이브랩"></span><span class="clg"><img class="clgimg" src="creatives/intro/633bb4ec40d4.png" alt="듀이셀"></span><span class="clg"><img class="clgimg" src="creatives/intro/1aac0d22d703.png" alt="원더브라"></span><span class="clg"><img class="clgimg" src="creatives/intro/41391a44860f.png" alt="안다르"></span><span class="clg"><img class="clgimg" src="creatives/intro/dd79fac3a26c.svg" alt="밸롭"></span><span class="clg"><img class="clgimg" src="creatives/intro/667b0a256fdf.png" alt="푸드올로지"></span><span class="clg"><img class="clgimg" src="creatives/intro/14cf634e6dce.png" alt="핫핑"></span><span class="clg"><img class="clgimg" src="creatives/intro/5257914d04a1.svg" alt="대웅제약"></span><span class="clg"><img class="clgimg" src="creatives/intro/2abbf4f56745.png" alt="젝시믹스"></span><span class="clg"><img class="clgimg" src="creatives/intro/be3d9f599dce.png" alt="락티브"></span><span class="clg"><img class="clgimg" src="creatives/intro/198900b3390c.png" alt="시크폭스"></span><span class="clg"><img class="clgimg" src="creatives/intro/ba0077c26399.png" alt="해피콜"></span><span class="clg"><img class="clgimg" src="creatives/intro/04c959ebf190.svg" alt="감탄브라"></span><span class="clg"><img class="clgimg" src="creatives/intro/b8b5002d449d.png" alt="이지듀"></span><span class="clg"><img class="clgimg" src="creatives/intro/9573efd22fbf.svg" alt="바이브랩"></span><span class="clg"><img class="clgimg" src="creatives/intro/633bb4ec40d4.png" alt="듀이셀"></span><span class="clg"><img class="clgimg" src="creatives/intro/1aac0d22d703.png" alt="원더브라"></span><span class="clg"><img class="clgimg" src="creatives/intro/41391a44860f.png" alt="안다르"></span><span class="clg"><img class="clgimg" src="creatives/intro/dd79fac3a26c.svg" alt="밸롭"></span><span class="clg"><img class="clgimg" src="creatives/intro/667b0a256fdf.png" alt="푸드올로지"></span><span class="cdup" aria-hidden="true"><span class="clg"><img class="clgimg" src="creatives/intro/14cf634e6dce.png" alt="핫핑"></span><span class="clg"><img class="clgimg" src="creatives/intro/5257914d04a1.svg" alt="대웅제약"></span><span class="clg"><img class="clgimg" src="creatives/intro/2abbf4f56745.png" alt="젝시믹스"></span><span class="clg"><img class="clgimg" src="creatives/intro/be3d9f599dce.png" alt="락티브"></span><span class="clg"><img class="clgimg" src="creatives/intro/198900b3390c.png" alt="시크폭스"></span><span class="clg"><img class="clgimg" src="creatives/intro/ba0077c26399.png" alt="해피콜"></span><span class="clg"><img class="clgimg" src="creatives/intro/04c959ebf190.svg" alt="감탄브라"></span><span class="clg"><img class="clgimg" src="creatives/intro/b8b5002d449d.png" alt="이지듀"></span><span class="clg"><img class="clgimg" src="creatives/intro/9573efd22fbf.svg" alt="바이브랩"></span><span class="clg"><img class="clgimg" src="creatives/intro/633bb4ec40d4.png" alt="듀이셀"></span><span class="clg"><img class="clgimg" src="creatives/intro/1aac0d22d703.png" alt="원더브라"></span><span class="clg"><img class="clgimg" src="creatives/intro/41391a44860f.png" alt="안다르"></span><span class="clg"><img class="clgimg" src="creatives/intro/dd79fac3a26c.svg" alt="밸롭"></span><span class="clg"><img class="clgimg" src="creatives/intro/667b0a256fdf.png" alt="푸드올로지"></span><span class="clg"><img class="clgimg" src="creatives/intro/14cf634e6dce.png" alt="핫핑"></span><span class="clg"><img class="clgimg" src="creatives/intro/5257914d04a1.svg" alt="대웅제약"></span><span class="clg"><img class="clgimg" src="creatives/intro/2abbf4f56745.png" alt="젝시믹스"></span><span class="clg"><img class="clgimg" src="creatives/intro/be3d9f599dce.png" alt="락티브"></span><span class="clg"><img class="clgimg" src="creatives/intro/198900b3390c.png" alt="시크폭스"></span><span class="clg"><img class="clgimg" src="creatives/intro/ba0077c26399.png" alt="해피콜"></span><span class="clg"><img class="clgimg" src="creatives/intro/04c959ebf190.svg" alt="감탄브라"></span><span class="clg"><img class="clgimg" src="creatives/intro/b8b5002d449d.png" alt="이지듀"></span><span class="clg"><img class="clgimg" src="creatives/intro/9573efd22fbf.svg" alt="바이브랩"></span><span class="clg"><img class="clgimg" src="creatives/intro/633bb4ec40d4.png" alt="듀이셀"></span><span class="clg"><img class="clgimg" src="creatives/intro/1aac0d22d703.png" alt="원더브라"></span><span class="clg"><img class="clgimg" src="creatives/intro/41391a44860f.png" alt="안다르"></span><span class="clg"><img class="clgimg" src="creatives/intro/dd79fac3a26c.svg" alt="밸롭"></span><span class="clg"><img class="clgimg" src="creatives/intro/667b0a256fdf.png" alt="푸드올로지"></span></span></div></div></div>
-<section class="slide crsec" id="s-copy" aria-label="리뷰로 쓰는 카피">
+<section class="slide crsec" id="s-know" aria-label="고객 공부">
   <div class="stage crwide">
     <div class="crhead ctr">
-      <span class="crey">리뷰로 쓰는 카피</span>
-      <h2>경쟁사 고객의 불만이<br>우리 카피가 됩니다</h2>
+      <span class="crey">우리 고객 공부</span>
+      <h2>우리 고객이 쓰는 말로<br>카피를 씁니다</h2>
+      <p>베스트셀러 한 켤레의 후기 7,739건에서 고른 말로 메시지를 만들었습니다.</p>
     </div>
-    <div class="crvs">
-      <div class="crrev">
-        <span class="crtag">경쟁사 후기</span>
-        <div class="crbub">"플리스라 좀 부해 보이긴 하지만"</div>
-        <div class="crbub">"허리 쪽은 탄력성이 떨어져서 흘러내리고"</div>
+    <div class="crlex">
+      <div class="crlexl">
+        <div class="crlr"><span class="crlw">"굽 있는데 가볍다"<em>237건</em></span><span class="crlto">제목으로</span><b>굽 높아도 가벼운</b></div>
+        <div class="crlr"><span class="crlw">"오래 걸어도 편하다"<em>450건</em></span><span class="crlto">첫 줄로</span><b>1만 보를 걸어도 편하게</b></div>
+        <div class="crlr"><span class="crlw">"피로가 덜하다"<em>357건</em></span><span class="crlto">이유와 묶어서</span><b>푹신한 쿠션</b></div>
       </div>
       <span class="crarr" aria-hidden="true"></span>
       <div class="crmsgc xbig">
-        <div class="crmh"><img src="creatives/axp/a1207eb6a9.webp" alt="카카오톡" width="22" height="22"><b>우리 브랜드 메시지</b><span class="crex">예시</span></div>
-        <p><b>부해 보이지 않는 넉넉한 핏</b>허리까지 잡아 주는 기모 플리스, 원하는 색으로 골라 보세요.</p>
-        <span class="crmbtn">플리스 보러 가기</span>
+        <div class="crmh"><img src="creatives/axp/a1207eb6a9.webp" alt="카카오톡" width="22" height="22"><b>완성 메시지</b><span class="crex">예시</span></div>
+        <p><b>굽 높아도 가벼운 스니커즈</b>1만 보를 걸어도 편하게, 푹신한 쿠션으로 주말 산책길에 신어 보세요.</p>
+        <span class="crmbtn">컬러 보러 가기</span>
       </div>
+    </div>
+    <div class="crfacts">
+      <div><span class="et">자사몰 월 매출</span><b>3월 최대</b><span class="ces">8월은 3월의 3분의 1</span><em>2월에 쿠폰을 먼저 손에</em></div>
+      <div><span class="et">두 번째 구매까지</span><b>51일</b><span class="ces">첫 구매 고객 중앙값</span><em>30~50일 뒤 두 번째 한 켤레 안내</em></div>
+      <div><span class="et">주문이 몰리는 시간</span><b>저녁 8~10시</b><span class="ces">평균 대비 1.62배</span><em>마감 안내는 저녁 7시에</em></div>
+    </div>
+    <p class="crcap">슈즈 브랜드 제안 사례 · 브랜드명 비공개</p>
+  </div>
+</section>
+<section class="slide alt crsec" id="s-rule" aria-label="브랜드 원칙">
+  <div class="stage crwide">
+    <div class="crhead ctr">
+      <span class="crey">브랜드 원칙</span>
+      <h2>브랜드가 정한 원칙은<br>그대로 지킵니다</h2>
+      <p>첫 인터뷰에서 들은 말을 모든 캠페인의 기준으로 씁니다.</p>
+    </div>
+    <div class="crint">
+      <div class="crinth"><span>인터뷰에서 들은 요청</span><span>메시온이 지킨 것</span></div>
+      <div class="crir"><span class="crask">싸다·초특가 같은 말은 쓰지 말아 주세요</span><b>가격 대신 신상 컬러·쿠폰 마감 같은 프로모션으로</b></div>
+      <div class="crir"><span class="crask">매주 목요일에 새 프로모션을 열어요</span><b>목요일 11시 기획전 발송</b></div>
+      <div class="crir"><span class="crask">고객 피로도가 걱정돼요. 주 2~3회까지만</span><b>1인당 주 1.5~2.5회로 설계</b></div>
+      <div class="crir"><span class="crask">반말은 빼고, 이모지는 괜찮아요</span><b>존댓말에 이모지 하나</b></div>
+      <div class="crir"><span class="crask">러닝화·등산화처럼 보이면 안 돼요</span><b>산책·일상 장면으로만</b></div>
+    </div>
+  </div>
+</section>
+<section class="slide crsec" id="s-opt" aria-label="발송 최적화">
+  <div class="stage crwide crsplit">
+    <div class="crhead">
+      <span class="crey">발송 최적화</span>
+      <h2>감 대신<br>실발송 숫자로 보냅니다</h2>
+      <p>클릭을 올리는 건 기본으로 넣고, 떨어뜨리는 습관은 첫 발송부터 뺍니다.</p>
+      <div class="crcall">
+        <b>같은 쿠폰을 연달아 보내면</b>
+        <div class="crdrop"><span><em>0.45%</em>첫 발송</span><span><em>0.28%</em>2일 뒤</span><span><em>0.24%</em>8일 뒤</span></div>
+        <p>그래서 같은 소재는 7일 안에 다시 보내지 않습니다.</p>
+      </div>
+    </div>
+    <div class="crchart" aria-label="상대 클릭률 막대 차트">
+      <div class="crchh"><b>상대 클릭률</b><span>메시온 발송 데이터 · 브랜드 평균 = 1.0 · 패션</span></div>
+      <div class="crax"><span></span><span class="axl"><i>0.7</i><i>1.0</i><i>1.3</i></span><span></span></div>
+      <div class="crrw xup"><span class="xlb">버튼에 할인 숫자</span><span class="xtr"><i style="--v:.24"></i></span><b>1.24</b></div>
+      <div class="crrw xup"><span class="xlb">일요일 발송</span><span class="xtr"><i style="--v:.16"></i></span><b>1.16</b></div>
+      <div class="crrw xup"><span class="xlb">마감·임박 표현</span><span class="xtr"><i style="--v:.05"></i></span><b>1.05</b></div>
+      <div class="crrw xdn"><span class="xlb">화요일 발송</span><span class="xtr"><i style="--v:.08"></i></span><b>0.92</b></div>
+      <div class="crrw xdn"><span class="xlb">15~18시 발송</span><span class="xtr"><i style="--v:.10"></i></span><b>0.90</b></div>
+      <div class="crrw xdn"><span class="xlb">7일 안 같은 소재</span><span class="xtr"><i style="--v:.12"></i></span><b>0.88</b></div>
+      <div class="crrw xdn"><span class="xlb">긴 본문(171자 초과)</span><span class="xtr"><i style="--v:.20"></i></span><b>0.80</b></div>
+      <div class="crrw xdn"><span class="xlb">질문으로 여는 첫 줄</span><span class="xtr"><i style="--v:.22"></i></span><b>0.78</b></div>
     </div>
   </div>
 </section>
@@ -2420,7 +2630,7 @@ body{background:#fff}
     <div class="crhead ctr">
       <span class="crey">반응별 발송</span>
       <h2>모두에게 같은 메시지를<br>보내지 않습니다</h2>
-      <p>한 사람에게 하루 2건 넘게 보내지 않아요.</p>
+      <p>반응에 따라 다음 메시지를 바꾸고, 쿠폰과 매체도 나눠 씁니다.</p>
     </div>
     <div class="crtree">
       <div class="crroot">기획전 메시지</div>
@@ -2431,19 +2641,40 @@ body{background:#fff}
         <div><span class="crwho">채널 친구가 아닌 고객</span><b>네이버 톡톡으로 보완</b></div>
       </div>
     </div>
+    <div class="crduo2">
+      <div class="crbx">
+        <span class="crbxh">계단식 쿠폰팩</span>
+        <p class="crbxp">3장을 한 번에 받게 하고 만료일을 나눠, 소멸 안내는 광고 대신 4.5원 알림톡으로.</p>
+        <div class="crtl">
+          <div class="crtc dl"><b>12월</b><span>3장 받기</span></div>
+          <div class="crtc"><b>연말</b><span>1장 소멸 안내</span></div>
+          <div class="crtc"><b>새해</b><span>2장 소멸 안내</span></div>
+          <div class="crtc"><b>성수기 전</b><span>3장 소멸 안내</span></div>
+        </div>
+      </div>
+      <div class="crbx">
+        <span class="crbxh">매체마다 맡는 일</span>
+        <div class="crmed">
+          <div><i class="xmd xbm">브랜드메시지</i><span>채널 친구 주력 캠페인</span><b>20원</b></div>
+          <div><i class="xmd xtt">스마트 톡톡</i><span>비친구 고객 보완</span><b>4원</b></div>
+          <div><i class="xmd xat">알림톡</i><span>받은 쿠폰 소멸 안내</span><b>4.5원</b></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 <section class="slide crsec" id="s-work" aria-label="일하는 방식">
   <div class="stage crwide">
     <div class="crhead ctr">
       <span class="crey">일하는 방식</span>
-      <h2>담당자님은 주 1회 승인만</h2>
+      <h2>담당자님 일은 줄어듭니다</h2>
+      <p>평소 쓰시는 단톡방에서 링크를 주고 검토만 하시면 됩니다.</p>
     </div>
     <div class="cr3c">
       <div class="crcut">
         <span class="crn">1</span>
-        <div class="crchat"><span>다음 주 겨울 기획전이에요<br><u>shop.example.com/winter</u></span></div>
-        <b>기획전 링크 전달</b>
+        <div class="crchat"><span>이번 주 목요일 프로모션이에요<br><u>shop.example.com/event</u></span></div>
+        <b>프로모션 링크 전달</b>
       </div>
       <div class="crcut mid">
         <span class="crn">2</span>
@@ -2453,9 +2684,10 @@ body{background:#fff}
       <div class="crcut">
         <span class="crn">3</span>
         <div class="crappr"><span>이번 주 캠페인 3건</span><i>승인 완료</i></div>
-        <b>주 1회 승인</b>
+        <b>검토하고 승인</b>
       </div>
     </div>
+    <div class="crget"><span>받아 보시는 것</span><ul><li>맞춤 운영 제안서</li><li>월 운영 캘린더</li><li>캠페인 소재</li><li>주간 성과 리포트</li></ul></div>
     <p class="crfoot">처음 한 번만 카페24·메이크샵 연동이 필요합니다.</p>
   </div>
 </section>
@@ -2463,7 +2695,7 @@ body{background:#fff}
   <div class="stage crwide">
     <div class="crhead ctr">
       <span class="crey">비용</span>
-      <h2>매달 청구서가 이렇게 달라집니다</h2>
+      <h2>이 모든 게 무료입니다<br><span class="crsub">내시는 건 발송비뿐</span></h2>
     </div>
     <div class="crrc">
       <div class="crbill">
@@ -2490,15 +2722,21 @@ body{background:#fff}
       <div><b>3원</b>톡톡 정보성</div>
       <div><b>4.5원</b>알림톡</div>
     </div>
+    <div class="crresrow">
+      <span class="crresh">메시온 고객사 실제 성과</span>
+      <div><b>1,012.4%</b><span>더마 코스메틱 B사 · 성수기 최고 ROAS</span></div>
+      <div><b>489.7%</b><span>언더웨어 A사 · 성수기 최고 ROAS</span></div>
+      <div><b>7.4%</b><span>식품·음료 C사 · 비회원 구매자 클릭률</span></div>
+    </div>
   </div>
 </section>
 <section class="slide fin" id="apply" aria-label="문의">
   <div class="stage fin2">
     <div class="apply"><div>
       <span class="kick">상담 신청</span>
-      <h2 class="t">우리 브랜드에 맞는 CRM,<br><span class="em">상담에서 먼저 보세요</span></h2>
+      <h2 class="t">우리 브랜드도 이렇게<br><span class="em">공부해 드릴까요?</span></h2>
       <ul class="crchk">
-        <li>후기로 본 카피 방향</li>
+        <li>후기로 본 우리 고객의 말</li>
         <li>지금 발송의 빈틈</li>
         <li>예상 발송비</li>
       </ul>
