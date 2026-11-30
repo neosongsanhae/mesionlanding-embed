@@ -297,3 +297,59 @@ body{background:#fff}
   .crir>b::before{top:6px}
   .crdg b{font-size:26px}
 }
+
+/* ===== 색·글자 크기 정돈(마지막에 덮어씀) =====
+   파랑: 버튼, 첫 화면 제목 강조, 메시온 청구서, 데이터 막대만. 나머지는 잉크·회색
+   글자 단계: 제목 48/40 · 리드 18 · 카드 제목 17 · 본문 15 · 캡션 13 */
+.crey{color:var(--c-mut);font-size:13px;letter-spacing:.02em}
+.crhead h2{font-size:clamp(28px,3vw,40px)}
+.crhead p{font-size:18px;color:var(--c-ink2)}
+.crhc h1{font-size:clamp(32px,3.5vw,48px)}
+.crlead{font-size:18px}
+.crtick li{font-size:15px}
+/* 첫 화면 카드 */
+.crdg b{color:var(--c-ink);font-size:clamp(26px,2.6vw,34px)}
+.crdg span{font-size:14px;color:var(--c-mut)}
+.crdosf{background:var(--c-g0);color:var(--c-ink2);font-size:13.5px}
+/* 고객 공부 */
+.crlw{font-size:15px}
+.crlw em{color:var(--c-mut);font-size:13px}
+.crlr>b{font-size:16px}
+.crmsgc.xbig{border-color:var(--c-ln);box-shadow:none}
+.crmsgc.xbig p b{color:var(--c-ink);font-size:19px}
+.crmsgc.xbig p{font-size:15px}
+.crfacts b{font-size:24px}
+.crfacts em{color:var(--c-ink);font-size:14.5px}
+.crfacts em::before{content:"→ ";color:var(--c-mut)}
+/* 원칙 표 */
+.crinth span+span{color:var(--c-ink2);background:var(--c-g0)}
+.crir>*{font-size:15.5px}
+.crir>b{font-weight:700}
+/* 발송 데이터 */
+.crdrop em{font-size:20px}
+.crdrop span:nth-child(2) em,.crdrop span:nth-child(3) em{color:var(--c-ink)}
+.crrw.xup b{color:var(--c-ink)}.crrw.xdn b{color:var(--c-ink)}
+.crrw .xlb{font-size:14.5px}
+/* 반응별 발송 */
+.crroot{background:var(--c-ink);font-size:17px}
+.crleaf b{font-size:17px}
+.crwho{font-size:13px}
+.crtc.dl{background:var(--c-g1)}.crtc.dl b{color:var(--c-ink)}
+.crbxh{font-size:17px}
+.crbxp{font-size:15px}
+/* 일하는 방식 */
+.crcut.mid{background:var(--c-g0);border-color:var(--c-ln2)}
+.crcut.mid>b{color:var(--c-ink)}
+.crcut.mid .crn{color:var(--c-mut)}
+.crdo li{background:#fff;color:var(--c-ink);border:1px solid var(--c-ln);font-size:14px}
+.crcut>b{font-size:17px}
+.crn{color:var(--c-mut)}
+.crget li{font-size:14px}
+/* 비용 */
+.crsub{color:var(--c-ink2);font-size:.55em;font-weight:700}
+.crbl{font-size:15px}
+.crbs b{font-size:20px}
+.crbill:not(.xme) .crbs b{color:var(--c-ink)}
+.crunit b{font-size:17px}
+.crresrow b{color:var(--c-ink);font-size:22px}
+.crresrow .crresh{font-size:13px;color:var(--c-mut)}
