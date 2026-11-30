@@ -381,3 +381,104 @@ body{background:#fff}
   .crsimple{grid-template-columns:minmax(0,1fr)}
   .crsar{transform:rotate(90deg);margin:14px 0}
 }
+
+/* ===== 도식·상호작용(v8) ===== */
+:root{--c-amb:#d97706;--c-ambt:#fef3c7;--c-grn:#03a94e;--c-grnt:#dcfce7;--c-kchat:#b9cbdc}
+button.crlr,button.crfc,.crleaf button{font:inherit;text-align:inherit;cursor:pointer}
+/* 섹션 배경에 옅은 색 */
+#deck>.slide#s-know{background:linear-gradient(180deg,#fff 0%,#f5f8ff 100%)!important}
+#deck>.slide#s-flow{background:#f6faf7!important}
+
+/* 후기 줄 */
+.crlr{width:100%;transition:border-color .2s,box-shadow .2s,transform .2s}
+.crlr:hover{transform:translateX(2px)}
+.crlr.on{border-color:var(--c-b);box-shadow:0 0 0 3px var(--c-bt)}
+.crlto.g1{background:var(--c-bt);color:var(--c-bd)}
+.crlto.g2{background:var(--c-ambt);color:#92400e}
+.crlto.g3{background:var(--c-grnt);color:#166534}
+.crlr.on .crlw em{color:var(--c-bd)}
+.crhint{font-size:12.5px;color:var(--c-mut);padding-left:4px}
+/* 폰 목업(카카오 대화창 느낌) */
+.crphone{width:100%;max-width:340px;justify-self:center;border:8px solid #1e293b;border-radius:32px;overflow:hidden;background:var(--c-kchat)}
+.crpbar{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#a9bdd0}
+.crpbar img{border-radius:5px}
+.crpbar b{font-size:13.5px;color:#1e293b}
+.crpbar .crex{margin-left:auto;background:rgba(255,255,255,.6)}
+.crpchat{padding:18px 14px 22px}
+.crbubble{background:#fff;border-radius:4px 14px 14px 14px;padding:16px 14px 14px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.crpt{margin:0 0 8px;font-size:17.5px;font-weight:800;line-height:1.4;color:var(--c-ink)}
+.crpb{margin:0;font-size:14.5px;line-height:1.65;color:var(--c-ink2)}
+.crbubble mark{background:transparent;color:inherit;border-radius:3px;padding:0 2px;transition:background .25s}
+.crbubble mark.on{background:#fde68a}
+.crbubble .crmbtn{margin-top:14px;background:var(--c-g1)}
+
+/* 단점 → 장점 뒤집기 카드 */
+.crfc{position:relative;display:block;padding:0;min-height:150px;perspective:900px;border:0;background:transparent}
+.crff,.crfb{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px;padding:18px 20px;border-radius:12px;backface-visibility:hidden;transition:transform .6s var(--ease,ease)}
+.crff{background:#fff;border:1px solid var(--c-ln)}
+.crfb{background:var(--c-b);border:1px solid var(--c-b);transform:rotateY(180deg);justify-content:center}
+.crfc.flip .crff{transform:rotateY(-180deg)}
+.crfc.flip .crfb{transform:rotateY(0)}
+.crfrom{font-size:16px;color:var(--c-ink2)}
+.crftap{margin-top:auto;font-size:12.5px;font-weight:700;color:var(--c-b)}
+.crfb .crfwhy{background:rgba(255,255,255,.18);color:#fff}
+.crfb .crfto{color:#fff;font-size:20px;margin-top:0}
+.crfb .crfto::before{content:"";}
+
+/* 클릭률 막대: 보이면 자라남 */
+.js .crchart .xtr i{transform:scaleX(0);transition:transform .9s var(--ease,ease)}
+.js .crrw.xup .xtr i{transform-origin:left}.js .crrw.xdn .xtr i{transform-origin:right}
+.js .slide.on .crchart .xtr i{transform:scaleX(1)}
+.crrw:nth-child(4) .xtr i{transition-delay:.05s}.crrw:nth-child(5) .xtr i{transition-delay:.1s}.crrw:nth-child(6) .xtr i{transition-delay:.15s}.crrw:nth-child(7) .xtr i{transition-delay:.2s}.crrw:nth-child(8) .xtr i{transition-delay:.25s}.crrw:nth-child(9) .xtr i{transition-delay:.3s}.crrw:nth-child(10) .xtr i{transition-delay:.35s}
+.crrw:hover{background:var(--c-g0)}
+.crdrop span:nth-child(2) em{color:var(--c-amb)!important}.crdrop span:nth-child(3) em{color:#dc2626!important}
+
+/* 원칙 표: 줄마다 차례로 */
+.js .crir{opacity:0;transform:translateY(6px);transition:opacity .5s,transform .5s}
+.js .slide.on .crir{opacity:1;transform:none}
+.crir:nth-child(3){transition-delay:.12s}.crir:nth-child(4){transition-delay:.24s}.crir:nth-child(5){transition-delay:.36s}.crir:nth-child(6){transition-delay:.48s}
+.crir:hover{background:var(--c-g0)}
+
+/* 반응별 갈래: 색 구분 + 미리보기 */
+.crroot{background:var(--c-ink)}
+.crleaf button{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:1px solid var(--c-ln);border-radius:12px;padding:22px 16px;text-align:center;transition:border-color .2s,box-shadow .2s,transform .2s}
+.crleaf button:hover{transform:translateY(-2px)}
+.crleaf .b1 .crwho{color:var(--c-bd)}.crleaf .b2 .crwho{color:var(--c-amb)}.crleaf .b3 .crwho{color:var(--c-grn)}
+.crleaf .b1.on{border-color:var(--c-b);box-shadow:0 0 0 3px var(--c-bt)}
+.crleaf .b2.on{border-color:var(--c-amb);box-shadow:0 0 0 3px var(--c-ambt)}
+.crleaf .b3.on{border-color:var(--c-grn);box-shadow:0 0 0 3px var(--c-grnt)}
+.crtprev{position:relative;width:100%;max-width:520px;margin:22px auto 0;min-height:112px}
+.crtprev>.crex{position:absolute;right:10px;top:10px}
+.crtm{position:absolute;inset:0;display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--c-ln);border-radius:4px 14px 14px 14px;padding:14px 16px;opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s;pointer-events:none}
+.crtm.on{opacity:1;transform:none}
+.crtmh{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--c-mut)}
+.crtmh img{border-radius:4px}
+.crtm b{font-size:17px;color:var(--c-ink)}
+.crtm>span:last-child{font-size:14.5px;color:var(--c-ink2)}
+.crtm.b1 b{color:var(--c-bd)}.crtm.b2 b{color:#b45309}.crtm.b3 b{color:#047857}
+
+/* 단계 진행 */
+.crsimple>div{transition:border-color .3s,background .3s,transform .3s}
+.crsimple>div.now{border-color:var(--c-b);background:var(--c-bt);transform:translateY(-3px)}
+.crsimple>div.now .crsn2{background:var(--c-b);color:#fff}
+.crsimple>div.done .crsn2{background:var(--c-ink);color:#fff}
+.crsimple>div.xme{border-color:var(--c-ln)}
+.crsimple>div.xme .crsn2{background:var(--c-g1);color:var(--c-ink2)}
+.crsimple>div.xme.now .crsn2{background:var(--c-b);color:#fff}
+
+/* 청구서 도장 찍히기 */
+.js .crstamp{opacity:0;transform:rotate(-12deg) scale(1.6);transition:opacity .3s .5s,transform .4s .5s cubic-bezier(.2,1.6,.4,1)}
+.js .slide.on .crstamp{opacity:1;transform:rotate(-12deg) scale(1)}
+.crbill.xme{background:linear-gradient(180deg,#fff 70%,#f5f8ff)}
+
+@media (prefers-reduced-motion: reduce){
+  .js .crchart .xtr i,.js .crir,.js .crstamp{transition:none;opacity:1;transform:none}
+  .crff,.crfb,.crtm{transition:none}
+}
+@media (max-width:980px){
+  .crphone{margin-top:6px}
+}
+.crdg b span{font-size:inherit;color:inherit}
+.crdg div:nth-child(1) b{color:var(--c-b)}
+.crdosh{background:var(--c-bt)}
+.crftap2{margin-top:6px;font-size:12px;color:rgba(255,255,255,.7)}
