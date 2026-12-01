@@ -2609,106 +2609,123 @@ body{background:#fff}
   .crsar{transform:rotate(90deg);margin:14px 0}
 }
 
-/* ===== 도식·상호작용(v8) ===== */
-:root{--c-amb:#d97706;--c-ambt:#fef3c7;--c-grn:#03a94e;--c-grnt:#dcfce7;--c-kchat:#b9cbdc}
-button.crlr,button.crfc,.crleaf button{font:inherit;text-align:inherit;cursor:pointer}
-/* 섹션 배경에 옅은 색 */
-#deck>.slide#s-know{background:linear-gradient(180deg,#fff 0%,#f5f8ff 100%)!important}
-#deck>.slide#s-flow{background:#f6faf7!important}
-
-/* 후기 줄 */
-.crlr{width:100%;transition:border-color .2s,box-shadow .2s,transform .2s}
-.crlr:hover{transform:translateX(2px)}
-.crlr.on{border-color:var(--c-b);box-shadow:0 0 0 3px var(--c-bt)}
-.crlto.g1{background:var(--c-bt);color:var(--c-bd)}
-.crlto.g2{background:var(--c-ambt);color:#92400e}
-.crlto.g3{background:var(--c-grnt);color:#166534}
-.crlr.on .crlw em{color:var(--c-bd)}
-.crhint{font-size:12.5px;color:var(--c-mut);padding-left:4px}
-/* 폰 목업(카카오 대화창 느낌) */
-.crphone{width:100%;max-width:340px;justify-self:center;border:8px solid #1e293b;border-radius:32px;overflow:hidden;background:var(--c-kchat)}
-.crpbar{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#a9bdd0}
-.crpbar img{border-radius:5px}
-.crpbar b{font-size:13.5px;color:#1e293b}
-.crpbar .crex{margin-left:auto;background:rgba(255,255,255,.6)}
-.crpchat{padding:18px 14px 22px}
-.crbubble{background:#fff;border-radius:4px 14px 14px 14px;padding:16px 14px 14px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.crpt{margin:0 0 8px;font-size:17.5px;font-weight:800;line-height:1.4;color:var(--c-ink)}
-.crpb{margin:0;font-size:14.5px;line-height:1.65;color:var(--c-ink2)}
-.crbubble mark{background:transparent;color:inherit;border-radius:3px;padding:0 2px;transition:background .25s}
-.crbubble mark.on{background:#fde68a}
-.crbubble .crmbtn{margin-top:14px;background:var(--c-g1)}
-
-/* 단점 → 장점 뒤집기 카드 */
-.crfc{position:relative;display:block;padding:0;min-height:150px;perspective:900px;border:0;background:transparent}
-.crff,.crfb{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px;padding:18px 20px;border-radius:12px;backface-visibility:hidden;transition:transform .6s var(--ease,ease)}
-.crff{background:#fff;border:1px solid var(--c-ln)}
-.crfb{background:var(--c-b);border:1px solid var(--c-b);transform:rotateY(180deg);justify-content:center}
-.crfc.flip .crff{transform:rotateY(-180deg)}
-.crfc.flip .crfb{transform:rotateY(0)}
-.crfrom{font-size:16px;color:var(--c-ink2)}
-.crftap{margin-top:auto;font-size:12.5px;font-weight:700;color:var(--c-b)}
-.crfb .crfwhy{background:rgba(255,255,255,.18);color:#fff}
-.crfb .crfto{color:#fff;font-size:20px;margin-top:0}
-.crfb .crfto::before{content:"";}
-
-/* 클릭률 막대: 보이면 자라남 */
-.js .crchart .xtr i{transform:scaleX(0);transition:transform .9s var(--ease,ease)}
-.js .crrw.xup .xtr i{transform-origin:left}.js .crrw.xdn .xtr i{transform-origin:right}
-.js .slide.on .crchart .xtr i{transform:scaleX(1)}
-.crrw:nth-child(4) .xtr i{transition-delay:.05s}.crrw:nth-child(5) .xtr i{transition-delay:.1s}.crrw:nth-child(6) .xtr i{transition-delay:.15s}.crrw:nth-child(7) .xtr i{transition-delay:.2s}.crrw:nth-child(8) .xtr i{transition-delay:.25s}.crrw:nth-child(9) .xtr i{transition-delay:.3s}.crrw:nth-child(10) .xtr i{transition-delay:.35s}
-.crrw:hover{background:var(--c-g0)}
-.crdrop span:nth-child(2) em{color:var(--c-amb)!important}.crdrop span:nth-child(3) em{color:#dc2626!important}
-
-/* 원칙 표: 줄마다 차례로 */
-.js .crir{opacity:0;transform:translateY(6px);transition:opacity .5s,transform .5s}
-.js .slide.on .crir{opacity:1;transform:none}
-.crir:nth-child(3){transition-delay:.12s}.crir:nth-child(4){transition-delay:.24s}.crir:nth-child(5){transition-delay:.36s}.crir:nth-child(6){transition-delay:.48s}
-.crir:hover{background:var(--c-g0)}
-
-/* 반응별 갈래: 색 구분 + 미리보기 */
-.crroot{background:var(--c-ink)}
-.crleaf button{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:1px solid var(--c-ln);border-radius:12px;padding:22px 16px;text-align:center;transition:border-color .2s,box-shadow .2s,transform .2s}
-.crleaf button:hover{transform:translateY(-2px)}
-.crleaf .b1 .crwho{color:var(--c-bd)}.crleaf .b2 .crwho{color:var(--c-amb)}.crleaf .b3 .crwho{color:var(--c-grn)}
-.crleaf .b1.on{border-color:var(--c-b);box-shadow:0 0 0 3px var(--c-bt)}
-.crleaf .b2.on{border-color:var(--c-amb);box-shadow:0 0 0 3px var(--c-ambt)}
-.crleaf .b3.on{border-color:var(--c-grn);box-shadow:0 0 0 3px var(--c-grnt)}
-.crtprev{position:relative;width:100%;max-width:520px;margin:22px auto 0;min-height:112px}
-.crtprev>.crex{position:absolute;right:10px;top:10px}
-.crtm{position:absolute;inset:0;display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--c-ln);border-radius:4px 14px 14px 14px;padding:14px 16px;opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s;pointer-events:none}
-.crtm.on{opacity:1;transform:none}
-.crtmh{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--c-mut)}
-.crtmh img{border-radius:4px}
-.crtm b{font-size:17px;color:var(--c-ink)}
-.crtm>span:last-child{font-size:14.5px;color:var(--c-ink2)}
-.crtm.b1 b{color:var(--c-bd)}.crtm.b2 b{color:#b45309}.crtm.b3 b{color:#047857}
-
-/* 단계 진행 */
-.crsimple>div{transition:border-color .3s,background .3s,transform .3s}
-.crsimple>div.now{border-color:var(--c-b);background:var(--c-bt);transform:translateY(-3px)}
-.crsimple>div.now .crsn2{background:var(--c-b);color:#fff}
-.crsimple>div.done .crsn2{background:var(--c-ink);color:#fff}
-.crsimple>div.xme{border-color:var(--c-ln)}
-.crsimple>div.xme .crsn2{background:var(--c-g1);color:var(--c-ink2)}
-.crsimple>div.xme.now .crsn2{background:var(--c-b);color:#fff}
-
-/* 청구서 도장 찍히기 */
-.js .crstamp{opacity:0;transform:rotate(-12deg) scale(1.6);transition:opacity .3s .5s,transform .4s .5s cubic-bezier(.2,1.6,.4,1)}
-.js .slide.on .crstamp{opacity:1;transform:rotate(-12deg) scale(1)}
-.crbill.xme{background:linear-gradient(180deg,#fff 70%,#f5f8ff)}
-
-@media (prefers-reduced-motion: reduce){
-  .js .crchart .xtr i,.js .crir,.js .crstamp{transition:none;opacity:1;transform:none}
-  .crff,.crfb,.crtm{transition:none}
-}
-@media (max-width:980px){
-  .crphone{margin-top:6px}
-}
 .crdg b span{font-size:inherit;color:inherit}
 .crdg div:nth-child(1) b{color:var(--c-b)}
 .crdosh{background:var(--c-bt)}
 .crftap2{margin-top:6px;font-size:12px;color:rgba(255,255,255,.7)}
+
+/* ===== 도식·상호작용(v9): 한 번, 스크롤에 맞춰 ===== */
+:root{--k-a:#2563eb;--k-at:#dbe7ff;--k-b:#d97706;--k-bt:#fdebc8;--k-c:#059669;--k-ct:#cdeee0;--c-kchat:#b9cbdc}
+button.crlr,.crleaf button{font:inherit;text-align:inherit;cursor:pointer}
+#deck>.slide#s-know{background:linear-gradient(180deg,#fff 0%,#f6f8ff 100%)!important}
+
+/* 후기 줄 ↔ 메시지 연결선 */
+.crlex{position:relative}
+.crlink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2}
+.crlink path{fill:none;stroke-width:2;opacity:.55;transition:opacity .3s,stroke-width .3s}
+.crlink circle{opacity:.8;transition:opacity .3s}
+.crlex.focus .crlink path:not(.hot),.crlex.focus .crlink circle:not(.hot){opacity:.1}
+.crlink path.hot{opacity:1;stroke-width:2.75}
+.crgap{display:block}
+.crlr{position:relative;z-index:1;width:100%;transition:border-color .25s,box-shadow .25s,background .25s}
+.crlto.g1{background:var(--k-at);color:#1e40af}.crlto.g2{background:var(--k-bt);color:#92400e}.crlto.g3{background:var(--k-ct);color:#065f46}
+.crlr[data-k="a"].hot{border-color:var(--k-a);box-shadow:0 0 0 3px var(--k-at)}
+.crlr[data-k="b"].hot{border-color:var(--k-b);box-shadow:0 0 0 3px var(--k-bt)}
+.crlr[data-k="c"].hot{border-color:var(--k-c);box-shadow:0 0 0 3px var(--k-ct)}
+.crlex.focus .crlr:not(.hot){opacity:.55}
+.crhint{font-size:12.5px;color:var(--c-mut);padding-left:4px}
+/* 폰 */
+.crphone{position:relative;z-index:1;width:100%;max-width:340px;justify-self:center;border:8px solid #1e293b;border-radius:32px;overflow:hidden;background:var(--c-kchat);box-shadow:0 30px 60px -30px rgba(15,23,42,.45)}
+.crpbar{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#a9bdd0}
+.crpbar img{border-radius:5px}.crpbar b{font-size:13.5px;color:#1e293b}.crpbar .crex{margin-left:auto;background:rgba(255,255,255,.6)}
+.crpchat{padding:18px 14px 22px}
+.crbubble{background:#fff;border-radius:4px 14px 14px 14px;padding:16px 14px 14px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.crpt{margin:0 0 8px;font-size:17.5px;font-weight:800;line-height:1.45;color:var(--c-ink)}
+.crpb{margin:0;font-size:14.5px;line-height:1.7;color:var(--c-ink2)}
+.crbubble .crmbtn{margin-top:14px;background:var(--c-g1)}
+.crbubble mark{color:inherit;background-repeat:no-repeat;background-position:0 88%;background-size:0% 42%;transition:background-size .8s cubic-bezier(.16,1,.3,1),filter .3s;padding:0 1px}
+.crbubble mark[data-k="a"]{background-image:linear-gradient(var(--k-at),var(--k-at))}
+.crbubble mark[data-k="b"]{background-image:linear-gradient(var(--k-bt),var(--k-bt))}
+.crbubble mark[data-k="c"]{background-image:linear-gradient(var(--k-ct),var(--k-ct))}
+.crlex.in .crbubble mark{background-size:100% 42%}
+.crlex.in .crbubble mark[data-k="a"]{transition-delay:.9s}.crlex.in .crbubble mark[data-k="b"]{transition-delay:1.1s}.crlex.in .crbubble mark[data-k="c"]{transition-delay:1.3s}
+.crbubble mark.hot{background-size:100% 100%!important;transition-delay:0s!important}
+.crlex.focus .crbubble mark:not(.hot){filter:grayscale(1) opacity(.5)}
+
+/* 단점 → 장점: 지워지고 바뀜 */
+.crba{display:flex;flex-direction:column;gap:10px;border:1px solid var(--c-ln);border-radius:12px;padding:20px;background:#fff;transition:transform .3s,box-shadow .3s}
+.crba:hover{transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(15,23,42,.35)}
+.crbef{margin:0;font-size:16px;line-height:1.5;color:var(--c-ink2)}
+.crbef span{position:relative;background-image:linear-gradient(#ef4444,#ef4444);background-repeat:no-repeat;background-position:0 55%;background-size:0% 2px;transition:background-size .7s cubic-bezier(.65,0,.35,1),color .5s}
+.crflip.in .crbef span{background-size:100% 2px;color:var(--c-mut)}
+.crba .crfwhy{opacity:0;transform:translateY(6px);transition:opacity .5s,transform .5s}
+.crba .craft{font-size:19px;letter-spacing:-.02em;color:var(--c-ink);opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s cubic-bezier(.16,1,.3,1)}
+.crba .craft::before{content:"→ ";color:var(--c-b)}
+.crflip.in .crfwhy,.crflip.in .craft{opacity:1;transform:none}
+.crflip.in .crba:nth-child(2) .crbef span{transition-delay:.2s}.crflip.in .crba:nth-child(2) .crfwhy{transition-delay:.8s}.crflip.in .crba:nth-child(2) .craft{transition-delay:1s}
+.crflip.in .crba:nth-child(3) .crbef span{transition-delay:.6s}.crflip.in .crba:nth-child(3) .crfwhy{transition-delay:1.2s}.crflip.in .crba:nth-child(3) .craft{transition-delay:1.4s}
+.crflip.in .crba:nth-child(4) .crbef span{transition-delay:1s}.crflip.in .crba:nth-child(4) .crfwhy{transition-delay:1.6s}.crflip.in .crba:nth-child(4) .craft{transition-delay:1.8s}
+
+/* 클릭률 막대 */
+.js .crchart .xtr i{transform:scaleX(0);transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.js .crrw.xup .xtr i{transform-origin:left}.js .crrw.xdn .xtr i{transform-origin:right}
+.js .slide.on .crchart .xtr i{transform:scaleX(1)}
+.crrw:nth-child(4) .xtr i{transition-delay:.05s}.crrw:nth-child(5) .xtr i{transition-delay:.1s}.crrw:nth-child(6) .xtr i{transition-delay:.15s}.crrw:nth-child(7) .xtr i{transition-delay:.2s}.crrw:nth-child(8) .xtr i{transition-delay:.25s}.crrw:nth-child(9) .xtr i{transition-delay:.3s}.crrw:nth-child(10) .xtr i{transition-delay:.35s}
+.crdrop span:nth-child(2) em{color:var(--k-b)!important}.crdrop span:nth-child(3) em{color:#dc2626!important}
+
+/* 원칙 표 */
+.js .crir{opacity:0;transform:translateY(6px);transition:opacity .5s,transform .5s}
+.js .slide.on .crir{opacity:1;transform:none}
+.crir:nth-child(3){transition-delay:.1s}.crir:nth-child(4){transition-delay:.2s}.crir:nth-child(5){transition-delay:.3s}.crir:nth-child(6){transition-delay:.4s}
+
+/* 반응별 갈래 */
+.crleaf button{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:1px solid var(--c-ln);border-radius:12px;padding:22px 16px;text-align:center;transition:border-color .25s,box-shadow .25s,opacity .25s}
+.crleaf .b1 .crwho{color:var(--k-a)}.crleaf .b2 .crwho{color:var(--k-b)}.crleaf .b3 .crwho{color:var(--k-c)}
+.crleaf button:not(.on){opacity:.7}.crleaf button:hover{opacity:1}
+.crleaf .b1.on{border-color:var(--k-a);box-shadow:0 0 0 3px var(--k-at)}
+.crleaf .b2.on{border-color:var(--k-b);box-shadow:0 0 0 3px var(--k-bt)}
+.crleaf .b3.on{border-color:var(--k-c);box-shadow:0 0 0 3px var(--k-ct)}
+.crlines i{transition:border-color .3s}
+.crtree[data-sel="0"] .crlines i:nth-child(1){border-color:var(--k-a)}
+.crtree[data-sel="1"] .crlines i:nth-child(2){border-color:var(--k-b)}
+.crtree[data-sel="2"] .crlines i:nth-child(3){border-color:var(--k-c)}
+.crtprev{position:relative;width:100%;max-width:520px;margin:22px auto 0;min-height:112px}
+.crtprev>.crex{position:absolute;right:10px;top:10px;z-index:1}
+.crtm{position:absolute;inset:0;display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--c-ln);border-radius:4px 14px 14px 14px;padding:14px 16px;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .45s cubic-bezier(.16,1,.3,1);pointer-events:none}
+.crtm.on{opacity:1;transform:none}
+.crtmh{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--c-mut)}
+.crtmh img{border-radius:4px}
+.crtm b{font-size:17px}.crtm.b1 b{color:#1e40af}.crtm.b2 b{color:#92400e}.crtm.b3 b{color:#065f46}
+.crtm>span:last-child{font-size:14.5px;color:var(--c-ink2)}
+
+/* 단계: 한 번 채워지는 진행 선 */
+.crsimple{position:relative}
+.crstrack{position:absolute;left:16%;right:16%;top:50%;height:2px;background:var(--c-ln);z-index:0}
+.crstrack i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--c-b);transition:width 1.8s cubic-bezier(.65,0,.35,1) .2s}
+.crsimple.run .crstrack i{width:100%}
+.crsimple>div{position:relative;z-index:1}
+.crsar{visibility:hidden}
+.crsimple>div .crsn2{transition:background .3s,color .3s}
+.crsimple.run>div .crsn2{background:var(--c-b);color:#fff}
+.crsimple.run>div:nth-of-type(1) .crsn2{transition-delay:.2s}
+.crsimple.run>div:nth-of-type(2) .crsn2{transition-delay:1.1s}
+.crsimple.run>div:nth-of-type(3) .crsn2{transition-delay:2s}
+.crsimple>div.xme{border-color:var(--c-ln)}
+.crsimple.run>div.xme{border-color:var(--c-b);box-shadow:0 0 0 3px var(--c-bt);transition:border-color .3s 1.1s,box-shadow .3s 1.1s}
+
+/* 청구서 도장 */
+.js .crstamp{opacity:0;transform:rotate(-12deg) scale(1.6);transition:opacity .3s .5s,transform .45s .5s cubic-bezier(.2,1.6,.4,1)}
+.js .slide.on .crstamp{opacity:1;transform:rotate(-12deg) scale(1)}
+
+@media (prefers-reduced-motion: reduce){
+  .js .crchart .xtr i,.js .crir,.js .crstamp,.crba .crfwhy,.crba .craft{transition:none;opacity:1;transform:none}
+  .crbef span,.crbubble mark,.crstrack i{transition:none}
+}
+@media (max-width:980px){
+  .crgap{display:none}
+  .crstrack{display:none}
+  .crphone{margin-top:6px}
+}
 </style>
 </head>
 <body>
@@ -2726,14 +2743,14 @@ button.crlr,button.crfc,.crleaf button{font:inherit;text-align:inherit;cursor:po
         <ul class="crtick"><li>솔루션비 0원</li><li>대행비 0원</li><li>담당자는 승인만</li></ul>
       </div>
       <div class="crdos" aria-label="한 브랜드를 맡았을 때 한 일">
-        <div class="crdosh"><b>슈즈 브랜드 하나를 맡았을 때</b><span class="crex">실제 사례</span></div>
+        <div class="crdosh"><b>애슬레저 브랜드 하나를 맡았을 때</b><span class="crex">실제 사례</span></div>
         <div class="crdg">
-          <div><b><span data-count="5.8" data-dec="1">5.8</span>만 건</b><span>읽은 고객 후기</span></div>
-          <div><b><span data-count="11.7" data-dec="1">11.7</span>만 건</b><span>분석한 자사몰 주문</span></div>
-          <div><b><span data-count="3">3</span>년 치</b><span>살펴본 검색 시즌</span></div>
-          <div><b><span data-count="48">48</span>장</b><span>만들어 드린 운영 제안서</span></div>
+          <div><b><span data-count="16">16</span>만 건</b><span>읽은 고객 후기</span></div>
+          <div><b><span data-count="258">258</span>개</b><span>정리한 고객 표현</span></div>
+          <div><b><span data-count="1">1</span>년 치</b><span>실측한 기존 카톡 발송</span></div>
+          <div><b><span data-count="3">3</span>년 치</b><span>살펴본 검색 추이</span></div>
         </div>
-        <div class="crdosf">브랜드 인터뷰 한 번으로 시작했습니다</div>
+        <div class="crdosf">모두 첫 제안서 한 권에 담았습니다</div>
       </div>
     </div>
   </div>
@@ -2747,13 +2764,14 @@ button.crlr,button.crfc,.crleaf button{font:inherit;text-align:inherit;cursor:po
       <p>기모 레깅스 하나에 달린 후기 3,526건에서 고객이 자주 쓴 말을 골랐습니다.</p>
     </div>
     <div class="crlex" id="crLex">
+      <svg class="crlink" aria-hidden="true"></svg>
       <div class="crlexl">
-        <button type="button" class="crlr on" data-k="a"><span class="crlw">"두껍지 않아요"<em>169건</em></span><span class="crlto g1">제목으로</span><b>기모인데 두껍지 않은</b></button>
+        <button type="button" class="crlr" data-k="a"><span class="crlw">"두껍지 않아요"<em>169건</em></span><span class="crlto g1">제목으로</span><b>기모인데 두껍지 않은</b></button>
         <button type="button" class="crlr" data-k="b"><span class="crlw">"따뜻해요"<em>948건</em></span><span class="crlto g2">장점 그대로</span><b>안감은 따뜻하고</b></button>
         <button type="button" class="crlr" data-k="c"><span class="crlw">"잡아줘요"<em>401건</em></span><span class="crlto g3">결과까지</span><b>핏은 날씬하게</b></button>
-        <span class="crhint">줄을 누르면 메시지 어디에 쓰였는지 보여요</span>
+        <span class="crhint">줄에 마우스를 올리면 메시지 속 위치를 짚어 줍니다</span>
       </div>
-      <span class="crarr" aria-hidden="true"></span>
+      <span class="crgap" aria-hidden="true"></span>
       <div class="crphone" aria-label="완성 메시지 예시">
         <div class="crpbar"><img src="creatives/axp/a1207eb6a9.webp" alt="" width="18" height="18"><b>브랜드 채널</b><span class="crex">예시</span></div>
         <div class="crpchat">
@@ -2767,18 +2785,24 @@ button.crlr,button.crfc,.crleaf button{font:inherit;text-align:inherit;cursor:po
     </div>
     <div class="crflip">
       <div class="crfliph"><b>단점은 장점으로 바꿔 씁니다</b><span>경쟁사 후기의 불만과 우리 고객의 걱정을 같은 자리에서 봅니다</span></div>
-      <button type="button" class="crfc">
-        <span class="crff"><i class="crfsrc">경쟁사 후기</i><span class="crfrom">"플리스라 좀 부해 보이긴 하지만"</span><span class="crftap">눌러서 바꿔 보기</span></span>
-        <span class="crfb"><span class="crfwhy">"부해 보여요" 언급 경쟁사 19% · 우리 1.7%</span><b class="crfto">부해 보이지 않는 넉넉한 핏</b><span class="crftap2">눌러서 원래 말 보기</span></span>
-      </button>
-      <button type="button" class="crfc">
-        <span class="crff"><i class="crfsrc">경쟁사 후기</i><span class="crfrom">"허리 쪽은 탄력성이 떨어져서 흘러내리고"</span><span class="crftap">눌러서 바꿔 보기</span></span>
-        <span class="crfb"><span class="crfwhy">우리 허리 말림 불만 0.4%</span><b class="crfto">허리까지 잡아 주는 기모 핏</b><span class="crftap2">눌러서 원래 말 보기</span></span>
-      </button>
-      <button type="button" class="crfc">
-        <span class="crff"><i class="crfsrc">우리 고객의 걱정</i><span class="crfrom">"민망해요"</span><span class="crftap">눌러서 바꿔 보기</span></span>
-        <span class="crfb"><span class="crfwhy">걱정하는 말은 그대로 쓰지 않음</span><b class="crfto">엉덩이까지 오는 기장</b><span class="crftap2">눌러서 원래 말 보기</span></span>
-      </button>
+      <div class="crba">
+        <i class="crfsrc">경쟁사 후기</i>
+        <p class="crbef"><span>"플리스라 좀 부해 보이긴 하지만"</span></p>
+        <span class="crfwhy">"부해 보여요" 언급 경쟁사 19% · 우리 1.7%</span>
+        <b class="craft">부해 보이지 않는 넉넉한 핏</b>
+      </div>
+      <div class="crba">
+        <i class="crfsrc">경쟁사 후기</i>
+        <p class="crbef"><span>"허리 쪽은 탄력성이 떨어져서 흘러내리고"</span></p>
+        <span class="crfwhy">우리 허리 말림 불만 0.4%</span>
+        <b class="craft">허리까지 잡아 주는 기모 핏</b>
+      </div>
+      <div class="crba">
+        <i class="crfsrc">우리 고객의 걱정</i>
+        <p class="crbef"><span>"민망해요"</span></p>
+        <span class="crfwhy">걱정하는 말은 그대로 쓰지 않음</span>
+        <b class="craft">엉덩이까지 오는 기장</b>
+      </div>
     </div>
     <p class="crcap">애슬레저 브랜드 제안 사례 · 브랜드명 비공개</p>
   </div>
@@ -2787,16 +2811,16 @@ button.crlr,button.crfc,.crleaf button{font:inherit;text-align:inherit;cursor:po
   <div class="stage crwide">
     <div class="crhead ctr">
       <span class="crey">브랜드 원칙</span>
-      <h2>브랜드가 정한 원칙은<br>그대로 지킵니다</h2>
-      <p>첫 인터뷰에서 들은 요청이 모든 캠페인의 기준이 됩니다.</p>
+      <h2>브랜드가 하던 방식과 원칙은<br>그대로 지킵니다</h2>
+      <p>지금 운영을 바꾸지 않고, 비어 있는 곳에만 더합니다.</p>
     </div>
     <div class="crint">
-      <div class="crinth"><span>인터뷰에서 들은 요청</span><span>메시온이 지킨 것</span></div>
-      <div class="crir"><span class="crask">싸다·초특가 같은 말은 쓰지 말아 주세요</span><b>가격 대신 신상 컬러·쿠폰 마감으로 말하기</b></div>
-      <div class="crir"><span class="crask">매주 목요일에 새 프로모션을 열어요</span><b>목요일 11시 기획전 발송</b></div>
-      <div class="crir"><span class="crask">피로도가 걱정돼요. 주 2~3회까지만 보내 주세요</span><b>1인당 주 1.5~2.5회만 발송</b></div>
-      <div class="crir"><span class="crask">반말은 빼고 이모지는 괜찮아요</span><b>존댓말에 이모지 하나</b></div>
-      <div class="crir"><span class="crask">러닝화·등산화처럼 보이면 안 돼요</span><b>산책·일상 장면만 사용</b></div>
+      <div class="crinth"><span>브랜드의 방식</span><span>메시온이 지킨 것</span></div>
+      <div class="crir"><span class="crask">타겟을 잘게 쪼개는 건 원하지 않아요</span><b>큰 그룹 두 개로만 운영</b></div>
+      <div class="crir"><span class="crask">지금 하는 클릭 고객 캠페인은 그대로 둬요</span><b>기존 발송은 두고 빈 요일·시간에만 추가</b></div>
+      <div class="crir"><span class="crask">혜택은 브랜드가 정해요</span><b>브랜드가 연 쿠폰·기획전만 사용</b></div>
+      <div class="crir"><span class="crask">고객이 하루에 너무 많이 받으면 안 돼요</span><b>1인당 하루 최대 2건</b></div>
+      <div class="crir"><span class="crask">몸에 대한 콤플렉스 표현은 쓰지 않아요</span><b>허리선·탄탄 같은 중립 표현으로</b></div>
     </div>
   </div>
 </section>
@@ -2858,6 +2882,7 @@ button.crlr,button.crfc,.crleaf button{font:inherit;text-align:inherit;cursor:po
       <p>링크 하나와 승인 한 번이면 됩니다.</p>
     </div>
     <div class="crsimple" id="crSteps">
+      <span class="crstrack" aria-hidden="true"><i></i></span>
       <div><span class="crsn2">1</span><b>링크 전달</b><span>진행할 프로모션만 알려 주세요</span></div>
       <i class="crsar" aria-hidden="true"></i>
       <div class="xme"><span class="crsn2">2</span><b>메시온이 운영</b><span>나머지는 메시온이 합니다</span></div>
@@ -2942,42 +2967,60 @@ button.crlr,button.crfc,.crleaf button{font:inherit;text-align:inherit;cursor:po
   </div>
 </section>
 <script>
-/* crm.html 상호작용: 숫자 올라가기, 후기 줄 ↔ 메시지 강조, 단점 카드 뒤집기, 반응별 메시지, 단계 진행 */
+/* crm.html 상호작용: 한 번만, 스크롤에 맞춰 자연스럽게. 자동으로 돌지 않음 */
 (function(){
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function seen(el,fn){ if(!el) return; if(!('IntersectionObserver' in window)) return fn(); var io=new IntersectionObserver(function(es){ if(es[0].isIntersecting){ io.disconnect(); fn(); } },{threshold:.3}); io.observe(el); }
-  // 숫자
+  function seen(el,fn,th){ if(!el) return; if(!('IntersectionObserver' in window)) return fn(); var io=new IntersectionObserver(function(es){ if(es[0].isIntersecting){ io.disconnect(); fn(); } },{threshold:th||.35}); io.observe(el); }
+  // 숫자 올라가기(한 번)
   seen(document.querySelector('.crdos'),function(){
+    if(still) return;
     document.querySelectorAll('[data-count]').forEach(function(el){
-      var to=+el.dataset.count, dec=+(el.dataset.dec||0), t0=0; if(still) return;
-      requestAnimationFrame(function f(t){ if(!t0)t0=t; var k=Math.min(1,(t-t0)/1200), v=to*(1-Math.pow(1-k,3)); el.textContent=v.toFixed(dec); if(k<1) requestAnimationFrame(f); else el.textContent=to.toFixed(dec); });
+      var to=+el.dataset.count, t0=0;
+      requestAnimationFrame(function f(t){ if(!t0)t0=t; var k=Math.min(1,(t-t0)/1400); el.textContent=Math.round(to*(1-Math.pow(1-k,4))); if(k<1) requestAnimationFrame(f); });
     });
   });
-  // 후기 줄 ↔ 메시지
+  // 후기 줄 → 메시지 속 위치 연결선
   var lex=document.getElementById('crLex');
   if(lex){
-    var rows=[].slice.call(lex.querySelectorAll('.crlr')), marks=lex.querySelectorAll('mark'), cur=0, user=false, tm=null;
-    function pick(i){ cur=i; var k=rows[i].dataset.k; rows.forEach(function(r,j){ r.classList.toggle('on',j===i); }); [].forEach.call(marks,function(m){ m.classList.toggle('on',m.dataset.k===k); }); }
-    rows.forEach(function(r,i){ r.addEventListener('click',function(){ user=true; clearInterval(tm); pick(i); }); r.addEventListener('mouseenter',function(){ user=true; clearInterval(tm); pick(i); }); });
-    pick(0);
-    seen(lex,function(){ if(still) return; tm=setInterval(function(){ if(!user) pick((cur+1)%rows.length); },2200); });
+    var svg=lex.querySelector('.crlink'), rows=[].slice.call(lex.querySelectorAll('.crlr')), NS='http://www.w3.org/2000/svg', paths=[];
+    var col={a:'#2563eb',b:'#d97706',c:'#059669'};
+    function draw(){
+      var box=lex.getBoundingClientRect(); svg.setAttribute('viewBox','0 0 '+box.width+' '+box.height); svg.innerHTML=''; paths=[];
+      if(innerWidth<981) return;
+      rows.forEach(function(r){
+        var k=r.dataset.k, m=lex.querySelector('mark[data-k="'+k+'"]'); if(!m) return;
+        var a=r.getBoundingClientRect(), b=m.getBoundingClientRect();
+        var x1=a.right-box.left, y1=a.top+a.height/2-box.top, x2=b.left-box.left-4, y2=b.top+b.height/2-box.top, dx=(x2-x1)*.5;
+        var pth=document.createElementNS(NS,'path');
+        pth.setAttribute('d','M'+x1+','+y1+' C'+(x1+dx)+','+y1+' '+(x2-dx)+','+y2+' '+x2+','+y2);
+        pth.setAttribute('stroke',col[k]); pth.setAttribute('data-k',k);
+        var dot=document.createElementNS(NS,'circle'); dot.setAttribute('cx',x2); dot.setAttribute('cy',y2); dot.setAttribute('r',3.5); dot.setAttribute('fill',col[k]); dot.setAttribute('data-k',k);
+        svg.appendChild(pth); svg.appendChild(dot); paths.push(pth);
+      });
+      if(lex.classList.contains('in')) paths.forEach(function(p){ p.style.strokeDasharray='none'; });
+    }
+    function focus(k){ lex.classList.toggle('focus',!!k); [].forEach.call(lex.querySelectorAll('[data-k]'),function(e){ e.classList.toggle('hot',e.dataset.k===k); }); }
+    rows.forEach(function(r){ r.addEventListener('mouseenter',function(){ focus(r.dataset.k); }); r.addEventListener('focus',function(){ focus(r.dataset.k); }); r.addEventListener('click',function(){ focus(r.dataset.k); }); });
+    lex.addEventListener('mouseleave',function(){ focus(null); });
+    draw(); addEventListener('resize',draw); document.fonts&&document.fonts.ready.then(draw);
+    seen(lex,function(){
+      draw();
+      paths.forEach(function(p,i){ var L=p.getTotalLength(); if(still) return; p.style.strokeDasharray=L; p.style.strokeDashoffset=L; p.getBoundingClientRect(); p.style.transition='stroke-dashoffset .9s cubic-bezier(.16,1,.3,1) '+(.25+i*.22)+'s'; p.style.strokeDashoffset=0; });
+      lex.classList.add('in');
+    });
   }
-  // 단점 카드
-  var fcs=[].slice.call(document.querySelectorAll('.crfc'));
-  fcs.forEach(function(c){ c.addEventListener('click',function(){ c.classList.toggle('flip'); }); });
-  seen(document.querySelector('.crflip'),function(){ fcs.forEach(function(c,i){ setTimeout(function(){ c.classList.add('flip'); }, still?0:900+i*500); }); });
-  // 반응별 메시지
+  // 단점 → 장점: 화면에 들어오면 한 번 바뀜
+  seen(document.querySelector('.crflip'),function(){ document.querySelector('.crflip').classList.add('in'); },.4);
+  // 반응별 메시지: 누른 갈래만
   var tree=document.getElementById('crTree');
   if(tree){
-    var bs=[].slice.call(tree.querySelectorAll('.crleaf button')), ms=tree.querySelectorAll('.crtm'), tc=0, tu=false, tt=null;
-    function show(i){ tc=i; bs.forEach(function(b,j){ b.classList.toggle('on',j===i); }); [].forEach.call(ms,function(m,j){ m.classList.toggle('on',j===i); }); }
-    bs.forEach(function(b,i){ b.addEventListener('click',function(){ tu=true; clearInterval(tt); show(i); }); });
-    seen(tree,function(){ if(still) return; tt=setInterval(function(){ if(!tu) show((tc+1)%bs.length); },2600); });
+    var bs=[].slice.call(tree.querySelectorAll('.crleaf button')), ms=tree.querySelectorAll('.crtm');
+    function show(i){ tree.dataset.sel=i; bs.forEach(function(b,j){ b.classList.toggle('on',j===i); b.setAttribute('aria-pressed',j===i?'true':'false'); }); [].forEach.call(ms,function(m,j){ m.classList.toggle('on',j===i); }); }
+    bs.forEach(function(b,i){ b.addEventListener('click',function(){ show(i); }); });
+    show(0);
   }
-  // 단계 진행
-  var st=document.getElementById('crSteps');
-  if(st){ var ds=[].slice.call(st.querySelectorAll(':scope>div')), si=0; function step(){ ds.forEach(function(d,j){ d.classList.toggle('now',j===si); d.classList.toggle('done',j<si); }); si=(si+1)%ds.length; }
-    seen(st,function(){ step(); if(!still) setInterval(step,1600); }); }
+  // 단계: 한 번 채워지는 진행 선
+  seen(document.getElementById('crSteps'),function(){ document.getElementById('crSteps').classList.add('run'); },.5);
 })();
 </script>
 </main>
