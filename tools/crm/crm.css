@@ -674,3 +674,43 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 .crexp li{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--c-ln);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--c-mut)}
 .crexp b{font-size:16px;color:var(--c-ink);letter-spacing:-.02em}
 #deck .crexp b span{font-size:inherit;color:inherit}
+
+/* 비용: 고정비 0원 + 건당 발송비 표를 한 상자로 */
+.crcostbox{max-width:1100px;margin:40px auto 0;border:1px solid var(--c-ln);border-radius:16px;background:#fff;overflow:hidden}
+.crcz{position:relative;display:grid;grid-template-columns:1fr 1fr 1.3fr;border-bottom:1px solid var(--c-ln)}
+.crcz>div{display:flex;flex-direction:column;gap:6px;padding:24px 28px;border-left:1px solid var(--c-ln)}
+.crcz>div:first-child{border-left:0}
+.crcz span{font-size:14px;color:var(--c-mut)}
+.crcz b{font-size:clamp(28px,2.8vw,36px);letter-spacing:-.04em;color:var(--c-b);font-variant-numeric:tabular-nums}
+.crcz .pay{background:var(--c-bt)}
+.crcz .pay b{font-size:clamp(20px,2vw,24px);color:var(--c-bd);margin-top:auto}
+.crcz .crstamp{right:18px;top:50%;margin-top:-39px}
+.crcmid{display:flex;align-items:center;gap:12px;padding:16px 28px 0;font-size:13.5px;font-weight:800;color:var(--c-ink2)}
+.crcmid::after{content:"";flex:1;border-top:1px dashed var(--c-ln2)}
+.crcostbox .crqt{margin:0;padding:8px 12px 12px}
+.crcostbox .qt{border:0;box-shadow:none;background:transparent}
+@media (max-width:760px){
+  .crcz{grid-template-columns:1fr 1fr}
+  .crcz .pay{grid-column:1/-1;border-left:0;border-top:1px solid var(--c-ln)}
+  .crcz .crstamp{top:14px;margin-top:0;right:10px;width:62px;height:62px;font-size:12px}
+  .crcz>div{padding:18px}
+  .crcmid{padding:14px 18px 0}
+}
+/* 발송비 표 축소 */
+#s-cost .crcostbox{max-width:960px}
+#s-cost .qt{padding:4px 18px 0;min-width:700px}
+#s-cost .qh{padding:8px 0}
+#s-cost .qh span{font-size:12.5px}
+#s-cost .qh img{width:16px;height:16px}
+#s-cost .qh,#s-cost .qrw{grid-template-columns:100px repeat(5,minmax(0,1fr))}
+#s-cost .qrw{padding:10px 0;font-size:14.5px}
+#s-cost .qnm{font-size:14px}
+#s-cost .qrw .na{font-size:11.5px;padding:3px 9px}
+#s-cost .qrw.me{margin:6px -24px 6px;padding:14px 24px;border-radius:12px;box-shadow:0 14px 28px -18px rgba(36,85,199,.7);transform:none}
+#s-cost .qrw.me b{font-size:clamp(20px,2vw,26px)}
+#s-cost .qrw.me .qnm b{font-size:16px}
+#s-cost .qrw.me small{font-size:10.5px;padding:2px 8px}
+#s-cost .crcz>div{padding:18px 24px}
+#s-cost .crcz b{font-size:clamp(24px,2.4vw,30px)}
+#s-cost .crcz .pay b{font-size:20px}
+#s-cost .crcz .crstamp{width:64px;height:64px;font-size:12px;margin-top:-32px}
