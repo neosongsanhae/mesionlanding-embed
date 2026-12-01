@@ -33,6 +33,12 @@ head += '<style>\n' + css + '</style>\n'
 topbar = cut(intro, '<div class="topbar">', '</div></div>').replace('href="intro.html"', 'href="crm.html"')
 pbar = '<div class="pbar"><i id="pfill"></i></div>'
 cstrip_i = intro.index('<div class="cstrip"'); cstrip = intro[cstrip_i:intro.index('\n', cstrip_i)].replace('--cd:22s', '--cd:40s')  # crm은 로고 띠를 더 천천히
+# 최근 가입 고객사 로고 3곳 추가(crm 페이지만, 12/1): 기존 띠와 같은 양식(clg·clgimg 회색)
+_new = ''.join(f'<span class="clg"><img class="clgimg" src="creatives/crm/{f}" alt="{n}"{st}></span>' for f, n, st in [
+    ('logo-miamasvin.png', '미아마스빈', ''), ('logo-lagirl.png', '라걸', ''), ('logo-yoonsoo.png', '안녕윤수야', ' style="height:32px"')])
+_last = re.findall(r'<span class="clg"><img class="clgimg"[^>]*alt="푸드올로지"[^>]*></span>', cstrip)[0]
+cstrip = cstrip.replace(_last, _last + _new)
+
 fb_i = intro.index('<div class="ldform" data-pre="b">')
 fb_j = intro.index('<div class="lddone">', fb_i); fb_j = intro.index('</div>\n      </div>', fb_j) + len('</div>\n      </div>')
 form_b = intro[fb_i:fb_j]
