@@ -2826,6 +2826,43 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 @media (min-width:761px){#deck .crlead{text-wrap:wrap}}
 @media (max-width:980px){.crhg{grid-template-columns:minmax(0,1fr)!important}}
 .crvf{font-size:15px;font-weight:700;color:var(--c-ink);padding:16px 18px}
+
+/* ===== 고객의 언어로 작성한 카피: 정돈 ===== */
+.crlex{grid-template-columns:minmax(0,1.15fr) 72px minmax(0,.85fr);max-width:1080px;align-items:center}
+.crlexl{gap:10px}
+.crlhd{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.1fr);padding:0 20px 2px;font-size:12.5px;font-weight:700;color:var(--c-mut)}
+.crlhd span:last-child{grid-column:3}
+.crlr{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.1fr);align-items:center;gap:0;padding:16px 20px}
+.crlw{display:flex;flex-direction:column;gap:3px;font-size:17px;font-weight:700;color:var(--c-ink)}
+.crlw q{quotes:"\201C" "\201D"}
+.crlw em{margin:0;font-style:normal;font-size:12.5px;font-weight:600;color:var(--c-mut)}
+.crlarr{justify-self:center;width:14px;height:2px;background:var(--c-ln2);position:relative}
+.crlarr::after{content:"";position:absolute;right:-1px;top:-3px;width:6px;height:6px;border-top:2px solid var(--c-ln2);border-right:2px solid var(--c-ln2);transform:rotate(45deg)}
+.crlc{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.crlc .crlto{font-style:normal;font-size:11.5px;padding:3px 8px;border-radius:4px}
+.crlc b{font-size:17px;letter-spacing:-.02em;color:var(--c-ink)}
+.crlr[data-k="a"].hot .crlarr,.crlr[data-k="a"].hot .crlarr::after{background:var(--k-a);border-color:var(--k-a)}
+.crlr[data-k="b"].hot .crlarr,.crlr[data-k="b"].hot .crlarr::after{background:var(--k-b);border-color:var(--k-b)}
+.crlr[data-k="c"].hot .crlarr,.crlr[data-k="c"].hot .crlarr::after{background:var(--k-c);border-color:var(--k-c)}
+.crlr[data-k] .crlarr::after{background:none}
+.crhint{padding:4px 20px 0}
+/* 경쟁사 약점 블록을 별도 소단락으로 */
+.crflip{margin-top:72px;padding-top:40px;border-top:1px dashed var(--c-ln2);max-width:1080px}
+.crfliph{flex-direction:column;align-items:center;text-align:center;gap:6px;margin-bottom:10px}
+.crfliph b{font-size:22px;letter-spacing:-.03em}
+.crfliph span{font-size:15px}
+.crba{min-height:168px}
+.crbef{font-size:16.5px}
+.crba .craft{font-size:19px}
+@media (max-width:980px){
+  .crlex{grid-template-columns:minmax(0,1fr)}
+  .crflip{margin-top:48px;padding-top:28px}
+}
+@media (max-width:560px){
+  .crlhd{display:none}
+  .crlr{grid-template-columns:minmax(0,1fr);row-gap:8px}
+  .crlarr{display:none}
+}
 </style>
 </head>
 <body>
@@ -2872,9 +2909,10 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
     <div class="crlex" id="crLex">
       <svg class="crlink" aria-hidden="true"></svg>
       <div class="crlexl">
-        <button type="button" class="crlr" data-k="a"><span class="crlw">"두껍지 않아요"<em>169건</em></span><span class="crlto g1">제목으로</span><b>기모인데 두껍지 않은</b></button>
-        <button type="button" class="crlr" data-k="b"><span class="crlw">"따뜻해요"<em>948건</em></span><span class="crlto g2">장점 그대로</span><b>안감은 따뜻하고</b></button>
-        <button type="button" class="crlr" data-k="c"><span class="crlw">"잡아줘요"<em>401건</em></span><span class="crlto g3">결과까지</span><b>핏은 날씬하게</b></button>
+        <div class="crlhd"><span>고객 리뷰 속 말</span><span>메시지에 쓴 자리</span></div>
+        <button type="button" class="crlr" data-k="a"><span class="crlw"><q>두껍지 않아요</q><em>리뷰 169건</em></span><span class="crlarr" aria-hidden="true"></span><span class="crlc"><i class="crlto g1">제목으로</i><b>기모인데 두껍지 않은</b></span></button>
+        <button type="button" class="crlr" data-k="b"><span class="crlw"><q>따뜻해요</q><em>리뷰 948건</em></span><span class="crlarr" aria-hidden="true"></span><span class="crlc"><i class="crlto g2">장점 그대로</i><b>안감은 따뜻하고</b></span></button>
+        <button type="button" class="crlr" data-k="c"><span class="crlw"><q>잡아줘요</q><em>리뷰 401건</em></span><span class="crlarr" aria-hidden="true"></span><span class="crlc"><i class="crlto g3">결과까지</i><b>핏은 날씬하게</b></span></button>
         <span class="crhint">줄에 마우스를 올리면 메시지 속 위치를 표시합니다</span>
       </div>
       <span class="crgap" aria-hidden="true"></span>
@@ -2890,7 +2928,7 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
       </div>
     </div>
     <div class="crflip">
-      <div class="crfliph"><b>경쟁사의 약점, 자사의 강점</b><span>같은 소구점에서 경쟁사 불만과 자사 리뷰를 비교해 공략 문구를 정합니다</span></div>
+      <div class="crfliph"><b>경쟁사의 약점, 자사의 강점</b><span>같은 소구점에서 경쟁사 불만과 자사 리뷰를 비교해 공략 문구를 정합니다.</span></div>
       <div class="crba">
         <i class="crfsrc">경쟁사 후기</i>
         <p class="crbef"><span>"플리스라 좀 부해 보이긴 하지만"</span></p>
