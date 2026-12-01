@@ -32,7 +32,7 @@ head += '<style>\n' + css + '</style>\n'
 
 topbar = cut(intro, '<div class="topbar">', '</div></div>').replace('href="intro.html"', 'href="crm.html"')
 pbar = '<div class="pbar"><i id="pfill"></i></div>'
-cstrip_i = intro.index('<div class="cstrip"'); cstrip = intro[cstrip_i:intro.index('\n', cstrip_i)]
+cstrip_i = intro.index('<div class="cstrip"'); cstrip = intro[cstrip_i:intro.index('\n', cstrip_i)].replace('--cd:22s', '--cd:40s')  # crm은 로고 띠를 더 천천히
 fb_i = intro.index('<div class="ldform" data-pre="b">')
 fb_j = intro.index('<div class="lddone">', fb_i); fb_j = intro.index('</div>\n      </div>', fb_j) + len('</div>\n      </div>')
 form_b = intro[fb_i:fb_j]
