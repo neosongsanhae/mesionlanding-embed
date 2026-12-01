@@ -714,3 +714,4 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 #s-cost .crcz b{font-size:clamp(24px,2.4vw,30px)}
 #s-cost .crcz .pay b{font-size:20px}
 #s-cost .crcz .crstamp{width:64px;height:64px;font-size:12px;margin-top:-32px}
+.crvoice .crvf{font-size:17.5px;letter-spacing:-.02em;padding:18px 20px;line-height:1.5}
