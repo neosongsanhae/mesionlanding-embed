@@ -636,3 +636,19 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
   .crlr{grid-template-columns:minmax(0,1fr);row-gap:8px}
   .crlarr{display:none}
 }
+
+/* 운영 원칙: 표 대신 한 줄 카드 */
+#deck>.slide#s-rule{padding-top:clamp(56px,6vw,80px)!important;padding-bottom:clamp(56px,6vw,80px)!important}
+#s-rule .crhead h2{font-size:clamp(26px,2.6vw,34px)}
+#s-rule .crhead p{margin-top:10px;font-size:16px}
+.crpills{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:1100px;margin:28px auto 0}
+.crpills div{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--c-ln);border-radius:12px;padding:14px 16px}
+.crpills span{font-size:12.5px;color:var(--c-mut)}
+.crpills b{position:relative;padding-left:20px;font-size:15px;line-height:1.45;color:var(--c-ink)}
+.crpills b::before{content:"";position:absolute;left:2px;top:6px;width:9px;height:5px;border-left:2.5px solid var(--c-b);border-bottom:2.5px solid var(--c-b);transform:rotate(-45deg)}
+.js .crpills div{opacity:0;transform:translateY(6px);transition:opacity .5s,transform .5s}
+.js .slide.on .crpills div{opacity:1;transform:none}
+.crpills div:nth-child(2){transition-delay:.08s}.crpills div:nth-child(3){transition-delay:.16s}.crpills div:nth-child(4){transition-delay:.24s}.crpills div:nth-child(5){transition-delay:.32s}
+@media (max-width:980px){.crpills{grid-template-columns:repeat(2,minmax(0,1fr))}.crpills div:last-child{grid-column:1/-1}}
+@media (prefers-reduced-motion: reduce){.js .crpills div{opacity:1;transform:none;transition:none}}
+.crpills b span{font-size:inherit;color:inherit}
