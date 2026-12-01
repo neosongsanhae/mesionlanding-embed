@@ -38,6 +38,8 @@ _new = ''.join(f'<span class="clg"><img class="clgimg" src="creatives/crm/{f}" a
     ('logo-miamasvin.png', '미아마스빈', ''), ('logo-lagirl.png', '라걸', ''), ('logo-yoonsoo.png', '안녕윤수야', ' style="height:32px"')])
 _last = re.findall(r'<span class="clg"><img class="clgimg"[^>]*alt="푸드올로지"[^>]*></span>', cstrip)[0]
 cstrip = cstrip.replace(_last, _last + _new)
+# 대웅제약 로고는 일부 브라우저(사파리)에서 회색 필터가 안 먹어 색이 남음 → 회색으로 바꾼 사본 사용
+cstrip = cstrip.replace('creatives/intro/5257914d04a1.svg', 'creatives/crm/logo-daewoong-gray.svg')
 
 fb_i = intro.index('<div class="ldform" data-pre="b">')
 fb_j = intro.index('<div class="lddone">', fb_i); fb_j = intro.index('</div>\n      </div>', fb_j) + len('</div>\n      </div>')
