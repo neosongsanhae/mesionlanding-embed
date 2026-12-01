@@ -546,3 +546,10 @@ button.crlr,.crleaf button{font:inherit;text-align:inherit;cursor:pointer}
   .crstat2 b{font-size:24px}
 }
 @media (max-width:980px){.crhg{grid-template-columns:minmax(0,1fr)}}
+
+/* 줄바꿈: 단어 단위, 제목은 균형, 문단은 끝줄 고아 방지 */
+html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
+#deck h1,#deck h2,#deck b,.crnote b{text-wrap:balance}
+#deck p,#deck li,#deck span{text-wrap:pretty}
+.nw{white-space:nowrap}
+@media (max-width:760px){.pcbr{display:none}}
