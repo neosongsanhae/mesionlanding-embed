@@ -565,3 +565,29 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 .crhg{grid-template-columns:minmax(0,1fr)!important}
 .crhc{max-width:860px}
 .crlead{max-width:none}
+
+/* ===== 첫 화면 오른쪽: 고객의 기준 ===== */
+.crhg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+.crhc{max-width:none}
+.crvoice{border:1px solid var(--c-ln);border-radius:12px;background:#fff;overflow:hidden;box-shadow:0 24px 48px -32px rgba(15,23,42,.35)}
+.crvh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 18px;background:var(--c-g0);border-bottom:1px solid var(--c-ln)}
+.crvh b{font-size:14.5px;color:var(--c-ink)}
+.crvb{padding:14px 18px 12px;border-bottom:1px solid var(--c-g1)}
+.crvk{display:block;font-size:12.5px;font-weight:800;color:var(--k-a);margin-bottom:8px}
+.crvb.warn .crvk{color:var(--k-b)}.crvb.buy .crvk{color:var(--k-c)}
+.crvr{display:grid;grid-template-columns:140px minmax(0,1fr) 52px;gap:10px;align-items:center;padding:3px 0}
+.crvr span{font-size:13.5px;color:var(--c-ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crvr i{display:block;height:8px;border-radius:2px;background:var(--k-a);width:calc(var(--p) / 40 * 100%)}
+.crvb.warn .crvr i{background:var(--k-b);width:calc(var(--p) / 40 * 100%)}
+.crvr b{font-size:13.5px;text-align:right;color:var(--c-ink);font-variant-numeric:tabular-nums}
+.crvb.buy p{display:flex;align-items:baseline;gap:10px;margin:0;padding:3px 0;font-size:13.5px;color:var(--c-ink2)}
+.crvb.buy p b{flex:none;font-size:18px;color:var(--c-ink);font-variant-numeric:tabular-nums;min-width:96px}
+.crvf{padding:12px 18px;font-size:13px;line-height:1.55;color:var(--c-ink2);background:var(--c-bt)}
+@keyframes crGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.js .crvr i{transform-origin:left;animation:crGrow 1s cubic-bezier(.16,1,.3,1) both}
+.js .crvb:nth-of-type(2) .crvr:nth-of-type(2) i{animation-delay:.3s}.js .crvb:nth-of-type(2) .crvr:nth-of-type(3) i{animation-delay:.4s}.js .crvb:nth-of-type(2) .crvr:nth-of-type(4) i{animation-delay:.5s}
+.js .crvb.warn .crvr:nth-of-type(2) i{animation-delay:.7s}.js .crvb.warn .crvr:nth-of-type(3) i{animation-delay:.8s}.js .crvb.warn .crvr:nth-of-type(4) i{animation-delay:.9s}
+@media (prefers-reduced-motion: reduce){.js .crvr i{animation:none}}
+@media (max-width:980px){.crhg{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:560px){.crvr{grid-template-columns:110px minmax(0,1fr) 46px}}
+.crvb.buy p b{min-width:116px}
