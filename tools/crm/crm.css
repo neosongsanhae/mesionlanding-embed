@@ -663,3 +663,9 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 .crlockm b::before{content:"";width:12px;height:9px;border:2px solid var(--c-ink);border-radius:2px;box-shadow:0 -6px 0 -3px #fff,0 -7px 0 -2px var(--c-ink);margin-top:5px}
 .crlockm span{font-size:13.5px;color:var(--c-mut)}
 .crrw .xlb{font-size:14.5px}
+/* 비용: 메시온 청구서 한 장만 */
+.crrc{grid-template-columns:minmax(0,1fr);max-width:440px}
+/* 발송비 표: 소개서 요금 표 양식 그대로 */
+.crqt{max-width:1100px;margin:36px auto 0;overflow-x:auto}
+#s-cost .qt{min-width:820px}
+#s-cost .qh,#s-cost .qrw{grid-template-columns:130px repeat(5,minmax(0,1fr))}
