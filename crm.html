@@ -2780,6 +2780,14 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 #deck p,#deck li,#deck span{text-wrap:pretty}
 .nw{white-space:nowrap}
 @media (max-width:760px){.pcbr{display:none}}
+
+/* 반응별 발송·일하는 방식: 내용에 맞게 여백 축소 */
+#deck>.slide#s-flow,#deck>.slide#s-work{padding-top:clamp(56px,6vw,80px)!important;padding-bottom:clamp(56px,6vw,80px)!important}
+#s-flow .crtree{margin-top:32px}
+#s-flow .crtprev{min-height:96px;margin-top:16px}
+#s-work .crsimple{margin-top:28px}
+#s-flow .crhead h2,#s-work .crhead h2{font-size:clamp(26px,2.6vw,34px)}
+#s-flow .crhead p,#s-work .crhead p{margin-top:10px;font-size:16px}
 </style>
 </head>
 <body>
