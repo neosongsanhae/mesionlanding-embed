@@ -2879,6 +2879,8 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 @media (max-width:980px){.crpills{grid-template-columns:repeat(2,minmax(0,1fr))}.crpills div:last-child{grid-column:1/-1}}
 @media (prefers-reduced-motion: reduce){.js .crpills div{opacity:1;transform:none;transition:none}}
 .crpills b span{font-size:inherit;color:inherit}
+/* text-wrap 지정이 nowrap을 덮지 않게 */
+#deck .nw,#deck span.nw{text-wrap:nowrap;white-space:nowrap}
 </style>
 </head>
 <body>
