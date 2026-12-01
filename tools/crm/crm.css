@@ -591,3 +591,11 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 @media (max-width:980px){.crhg{grid-template-columns:minmax(0,1fr)!important}}
 @media (max-width:560px){.crvr{grid-template-columns:110px minmax(0,1fr) 46px}}
 .crvb.buy p b{min-width:116px}
+/* 줄바꿈: 끝줄이 짧게 남지 않도록 문단도 균형 */
+.crlead,.crhead p,.crcall p,.crvf,.crbxp{text-wrap:balance}
+@media (max-width:560px){.crvb.buy p{flex-direction:column;gap:0}.crvb.buy p b{min-width:0}}
+#deck .crlead,#deck .crhead p,#deck .crcall p,#deck .crvf,#deck .crbxp{text-wrap:balance}
+.crhg{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important}
+@media (min-width:761px){#deck .crlead{text-wrap:wrap}}
+@media (max-width:980px){.crhg{grid-template-columns:minmax(0,1fr)!important}}
+.crvf{font-size:15px;font-weight:700;color:var(--c-ink);padding:16px 18px}
