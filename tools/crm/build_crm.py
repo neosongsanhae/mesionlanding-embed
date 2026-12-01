@@ -11,9 +11,9 @@ body = open(P('tools/crm/body.html'), encoding='utf-8').read()
 css = open(P('tools/crm/crm.css'), encoding='utf-8').read()
 
 URL = 'https://neosongsanhae.github.io/mesionlanding-embed/crm.html'
-title = '메시온 CRM 대행 | 솔루션비·대행비 0원'
-og_title = 'CRM 운영, 이제 맡기세요. 솔루션비·대행비 0원'
-desc = '후기로 쓴 카피, 데이터로 정한 발송까지 메시온이 맡습니다. 카카오·네이버 메시지를 솔루션비·대행비 없이 발송비만으로.'
+title = '메시온 CRM 대행 | 고객의 언어로 설계하는 CRM, 솔루션비·대행비 0원'
+og_title = '고객의 언어로 설계하는 CRM, 솔루션비·대행비 0원'
+desc = '고객 리뷰 속 말로 카피와 캠페인을 설계하고 카카오·네이버 메시지 발송까지 메시온이 운영합니다. 담당자는 주 단위로 승인만 하면 되고, 솔루션 이용료와 대행비 없이 발송비만 냅니다.'
 SRC = 'CRM 대행 페이지'
 
 def cut(s, start, end_tok, from_idx=0):
@@ -24,8 +24,11 @@ head = re.sub(r'<title>.*?</title>', '<title>%s</title>' % title, head, flags=re
 head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>' + desc, head)
 head = re.sub(r'(<meta (?:property|name)="(?:og|twitter):description" content=")[^"]*', lambda m: m.group(1) + desc, head)
 head = re.sub(r'(<meta (?:property|name)="(?:og|twitter):title" content=")[^"]*', lambda m: m.group(1) + og_title, head)
-head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1) + '메시온 CRM 대행: ' + og_title, head)
+head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1) + '고객의 언어로 설계하는 CRM, 솔루션비·대행비 0원. 고객 리뷰 6,928건 분석 예시', head)
 head = head.replace('https://neosongsanhae.github.io/mesionlanding-embed/intro.html', URL)
+# 공유 이미지: tools/og/og-crm.html 을 1200x630으로 캡처한 creatives/og-crm.png (바꾸면 ?v= 올리기)
+OG_IMG = 'https://neosongsanhae.github.io/mesionlanding-embed/creatives/og-crm.png?v=1'
+head = re.sub(r'https://neosongsanhae\.github\.io/mesionlanding-embed/creatives/og-intro\.png\?v=\d+', OG_IMG, head)
 head = head.replace("page_name:'intro'", "page_name:'crm'")
 head = head.replace('{id:"intro",name:"소개서 웹페이지"', '{id:"crm",name:"%s"' % SRC)
 head += '<style>\n' + css + '</style>\n'
