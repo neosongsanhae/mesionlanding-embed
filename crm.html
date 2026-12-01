@@ -2896,6 +2896,11 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 .crqt{max-width:1100px;margin:36px auto 0;overflow-x:auto}
 #s-cost .qt{min-width:820px}
 #s-cost .qh,#s-cost .qrw{grid-template-columns:130px repeat(5,minmax(0,1fr))}
+/* 발송 데이터 전문성 칩 */
+.crexp{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:460px}
+.crexp li{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--c-ln);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--c-mut)}
+.crexp b{font-size:16px;color:var(--c-ink);letter-spacing:-.02em}
+#deck .crexp b span{font-size:inherit;color:inherit}
 </style>
 </head>
 <body>
@@ -3000,6 +3005,8 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
     <div class="crhead">
       <span class="crey">발송 방식 · 발송 데이터</span>
       <h2>메시온 발송 데이터로 도출한 원칙</h2>
+      <p>15개월 동안 쌓인 메시온 실발송 데이터를 업종과 브랜드 규모별로 나누고, 같은 브랜드의 평균과 비교해 검증한 원칙만 씁니다.</p>
+      <ul class="crexp"><li><b>15개월</b>누적 실발송 데이터</li><li><b>업종·규모별</b>나눠서 검증</li><li><b>브랜드 평균 대비</b>상대 성과로 비교</li><li><b>문구·시간·버튼</b>요소 단위 분석</li></ul>
     </div>
     <div class="crchart" aria-label="클릭 성과 막대 차트">
       <div class="crchh"><b>클릭 성과</b><span>메시온 발송 데이터 · 브랜드 평균 = 1.0 · 패션</span></div>

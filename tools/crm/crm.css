@@ -669,3 +669,8 @@ html body,#deck,.ldm,.gfoot{word-break:keep-all;overflow-wrap:break-word}
 .crqt{max-width:1100px;margin:36px auto 0;overflow-x:auto}
 #s-cost .qt{min-width:820px}
 #s-cost .qh,#s-cost .qrw{grid-template-columns:130px repeat(5,minmax(0,1fr))}
+/* 발송 데이터 전문성 칩 */
+.crexp{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:460px}
+.crexp li{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--c-ln);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--c-mut)}
+.crexp b{font-size:16px;color:var(--c-ink);letter-spacing:-.02em}
+#deck .crexp b span{font-size:inherit;color:inherit}
